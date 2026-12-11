@@ -53,6 +53,7 @@ figure.shot figcaption b{color:var(--tinta)}
 .shot-alto img{max-height:640px;width:auto;margin:0 auto}
 .cap4 figure.shot img{max-height:285px;width:auto;margin:0 auto}
 .cap4 figure.shot figcaption{text-align:center}
+figure.shot.form-shot img{max-height:700px;width:auto}
 .shot-540 img{max-height:540px;width:auto;margin:0 auto}
 .shot-540 figcaption{max-width:840px;margin-left:auto;margin-right:auto}
 
@@ -329,19 +330,37 @@ blockquote.cita cite{display:block;margin-top:14px;font:400 26px/1.3 var(--font-
   </div>
 </section>
 
+<section class="diapositiva" data-seccion="Evaluación" id="dp-formulario" data-label="Las fotos del examen, por formulario"
+  data-speaker-notes="Tiempo: 14:30–15:30. Cómo llegan los exámenes a la IA. Al terminar el parcial en papel, cada estudiante, de forma voluntaria, toma una foto de cada página y la sube al formulario de Google del curso (bit.ly/fundamentacionenfisica20). El formulario registra su cuenta institucional, su identificación y la hora. Las fotos quedan en el Google Drive del profesor. Claude las lee desde Drive, con el conector de Google Drive, y propone la calificación con la rúbrica del examen. El profesor califica por su cuenta los exámenes en papel y después compara. El estudiante usa esas mismas fotos para su autoevaluación con la IA que prefiera. No se publican datos de estudiantes: las fotos y las notas se quedan en el Drive del profesor.">
+  <p class="ceja">Evaluación · Cómo llegan los exámenes</p>
+  <h2 class="titulo">Las fotos del examen llegan por un formulario de Google</h2>
+  <div class="g2-40" style="grid-template-columns:minmax(0,0.62fr) minmax(0,1.38fr)">
+    <figure class="shot form-shot"><img src="img/formulario.webp" alt="Formulario de Google del curso para subir las fotos del examen: identificación, correo institucional y una imagen por página"><figcaption><b>Formulario del curso:</b> <a href="https://bit.ly/fundamentacionenfisica20">bit.ly/fundamentacionenfisica20</a></figcaption></figure>
+    <div class="pila">
+      <ol class="pasos">
+        <li><strong>El estudiante, voluntariamente,</strong> toma una foto de cada página de su examen en papel y la sube al formulario desde el celular, con su cuenta institucional.</li>
+        <li class="frag"><strong>Claude lee las fotos desde Google Drive</strong>, donde las guarda el formulario, y propone los puntos de cada apartado con la rúbrica del examen.</li>
+        <li class="frag"><strong>El profesor califica por su cuenta</strong> los exámenes en papel y compara: la nota oficial es la suya.</li>
+        <li class="frag"><strong>El estudiante usa esas mismas fotos</strong> para revisar su examen con la IA que prefiera.</li>
+      </ol>
+      <div class="caja c1 frag"><p>Las fotos y las notas se quedan en el Drive del profesor: ningún dato de estudiantes se publica.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="diapositiva" data-seccion="Evaluación" id="dp-calificador" data-label="El calificador: dos caras"
-  data-speaker-notes="Tiempo: 14:30–16:00. A partir del mismo documento del examen con soluciones, una skill construye una página web, el calificador, con dos modos. Modo profesor: se suben las fotos de las páginas del examen; Claude lee la letra del estudiante, asigna puntos por apartado según la rúbrica, transcribe lo que escribió y justifica cada puntaje. El profesor corrige cualquier puntaje y la nota se recalcula. Modo estudiante: una guía de cinco pasos que funciona con cuentas gratuitas. En el tercer parcial los estudiantes subieron sus fotos con un formulario de Google y los siete exámenes recibidos se calificaron en una sola sesión, con una página de resultados por estudiante.">
+  data-speaker-notes="Tiempo: 15:30–16:30. A partir del mismo documento del examen con soluciones, una skill construye una página web, el calificador, con dos modos. Modo profesor: se suben las fotos de las páginas del examen; Claude lee la letra del estudiante, asigna puntos por apartado según la rúbrica, transcribe lo que escribió y justifica cada puntaje. El profesor corrige cualquier puntaje y la nota se recalcula. Modo estudiante: una guía de cinco pasos que funciona con cuentas gratuitas. En el tercer parcial los estudiantes subieron sus fotos con un formulario de Google y los siete exámenes recibidos se calificaron en una sola sesión, con una página de resultados por estudiante.">
   <p class="ceja">Evaluación · Calificación asistida</p>
   <h2 class="titulo">Del documento del examen a un calificador con dos caras</h2>
   <div class="g2" style="gap:36px">
     <figure class="shot shot-540"><img src="img/cal-profesor.webp" alt="Calificador, modo profesor: páginas del examen y rúbrica"><figcaption><b>Modo profesor.</b> Se suben las fotos del examen; Claude propone los puntos de cada apartado con su justificación, y el profesor los corrige.</figcaption></figure>
     <figure class="shot shot-540"><img src="img/cal-estudiante.webp" alt="Calificador, modo estudiante: guía de cinco pasos"><figcaption><b>Modo estudiante.</b> Cinco pasos para revisar el propio examen con una IA, también con cuentas gratuitas.</figcaption></figure>
   </div>
-  <p class="nota frag" style="margin-top:16px">Se construye solo a partir del LaTeX del examen: enunciados, soluciones y rúbrica. En el tercer parcial, los exámenes recibidos por formulario se calificaron en una sola sesión.</p>
+  <p class="nota frag" style="margin-top:16px">Se construye solo a partir del LaTeX del examen: enunciados, soluciones y rúbrica. En el tercer parcial, los exámenes recibidos por el formulario se calificaron en una sola sesión, leyendo las fotos desde Drive.</p>
 </section>
 
 <section class="diapositiva" data-seccion="Evaluación" id="dp-coincide" data-label="¿Califica como el profesor?"
-  data-speaker-notes="Tiempo: 16:00–17:00. La pregunta obvia: ¿califica bien? En el segundo parcial el profesor calificó por su cuenta, sin mirar la propuesta de Claude, y luego comparó: las notas coincidieron bastante bien. La nota de Claude es una propuesta: la oficial la pone el profesor. Lo que se ahorra es el tiempo de leer y transcribir; lo que se gana es una justificación escrita por apartado que el estudiante puede leer. Si se quiere un dato cuantitativo, el siguiente paso es comparar sistemáticamente (diferencia media por estudiante) en un piloto.">
+  data-speaker-notes="Tiempo: 16:30–17:15. La pregunta obvia: ¿califica bien? En el segundo parcial el profesor calificó por su cuenta, sin mirar la propuesta de Claude, y luego comparó: las notas coincidieron bastante bien. La nota de Claude es una propuesta: la oficial la pone el profesor. Lo que se ahorra es el tiempo de leer y transcribir; lo que se gana es una justificación escrita por apartado que el estudiante puede leer. Si se quiere un dato cuantitativo, el siguiente paso es comparar sistemáticamente (diferencia media por estudiante) en un piloto.">
   <p class="ceja">Evaluación · Confiabilidad</p>
   <h2 class="titulo">¿Califica como el profesor?</h2>
   <div class="g2-60">
@@ -357,14 +376,14 @@ blockquote.cita cite{display:block;margin-top:14px;font:400 26px/1.3 var(--font-
 </section>
 
 <section class="diapositiva" data-seccion="Evaluación" id="dp-autoeval" data-label="Autoevaluación con la IA que el estudiante elija"
-  data-speaker-notes="Tiempo: 17:00–18:00. El modo estudiante copia unas instrucciones con los enunciados, las soluciones, la rúbrica y las reglas de escritura matemática. El estudiante las pega en el asistente que prefiera (Claude, Gemini o ChatGPT; funciona con cuentas gratuitas), adjunta las fotos de su examen y conversa: por qué perdió puntos, cómo se resolvía, qué repasar. Las instrucciones piden a la IA transcribir primero lo que escribió el estudiante, literalmente, y no exigir unidades en los pasos intermedios. Los tres enlaces son conversaciones reales de un estudiante del segundo parcial, compartidas como ejemplo. En el tercer parcial, 8 estudiantes enviaron su conversación y el profesor la tuvo en cuenta en la nota definitiva.">
+  data-speaker-notes="Tiempo: 17:15–18:00. El modo estudiante copia unas instrucciones con los enunciados, las soluciones, la rúbrica y las reglas de escritura matemática. El estudiante las pega en el asistente que prefiera (Claude, Gemini o ChatGPT; funciona con cuentas gratuitas), adjunta las fotos de su examen y conversa: por qué perdió puntos, cómo se resolvía, qué repasar. Las instrucciones piden a la IA transcribir primero lo que escribió el estudiante, literalmente, y no exigir unidades en los pasos intermedios. Los tres enlaces son conversaciones reales de un estudiante del segundo parcial, compartidas como ejemplo. En el tercer parcial, 8 estudiantes enviaron su conversación y el profesor la tuvo en cuenta en la nota definitiva.">
   <p class="ceja">Evaluación · Autoevaluación</p>
   <h2 class="titulo">Cada estudiante revisa su examen con la IA que prefiera</h2>
   <div class="g2-60">
     <div class="pila">
       <ol class="pasos">
         <li>Copia las instrucciones del calificador: enunciados, soluciones, rúbrica y reglas para escribir las fórmulas.</li>
-        <li class="frag">Las pega en <strong>Claude, Gemini o ChatGPT</strong>, también con cuenta gratuita, y adjunta las fotos de su examen.</li>
+        <li class="frag">Las pega en <strong>Claude, Gemini o ChatGPT</strong>, también con cuenta gratuita, y adjunta las mismas fotos que subió al formulario.</li>
         <li class="frag">La IA transcribe lo que él escribió y luego lo evalúa con la rúbrica del profesor.</li>
         <li class="frag">Conversa: por qué perdió puntos, cómo se resolvía, qué repasar.</li>
       </ol>
