@@ -1,0 +1,543 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Aprendizaje activo con IA · Fundamentación en Física</title>
+<style>
+:root{
+  --t-rotulo:25px; --t-peq:30px; --t-cuerpo:37px; --t-titulo:70px; --t-portada:132px;
+}
+/* ── Charla: la tecnología del curso (lienzo 2280 × 1080, px) ── */
+section.diapositiva{position:relative}
+section.diapositiva p{margin:0 0 14px}
+section.diapositiva .ceja{font:600 var(--t-rotulo)/1 var(--font-body);text-transform:uppercase;margin:0 0 6px}
+section.diapositiva strong{font-weight:700}
+section.diapositiva .sub{color:var(--tinta2);font-size:var(--t-peq)}
+section.diapositiva a{color:var(--res);text-decoration-thickness:2px;text-underline-offset:5px}
+
+/* rejillas */
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.g2-60{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:44px;align-items:start}
+.g2-40{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:44px;align-items:start}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;align-items:start}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;align-items:start}
+.pila > * + *{margin-top:18px}
+
+/* cajas */
+.caja{background:var(--panel);border:2px solid var(--linea);border-left:9px solid var(--res);padding:16px 24px}
+.caja.c1{border-left-color:var(--caso1)}
+.caja.c2{border-left-color:var(--caso2)}
+.caja h3{font-size:34px;margin:0 0 8px}
+.caja p:last-child{margin-bottom:0}
+.kf{border:2px solid var(--res);background:var(--res-50);padding:14px 26px;text-align:center;font-size:40px}
+.nota{font-size:var(--t-peq);color:var(--tinta2)}
+ul.lista{margin:0;padding-left:1.1em}
+ul.lista li{margin-bottom:10px}
+ol.pasos{margin:0;padding-left:1.3em}
+ol.pasos li{margin-bottom:12px}
+
+/* fragmentos (↓ ↑) */
+.frag{opacity:.0;transform:translateY(10px);transition:opacity .35s ease,transform .35s ease}
+.frag.frag-on{opacity:1;transform:none}
+
+/* cifras */
+.cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.cifra{background:var(--panel);border:2px solid var(--linea);border-top:9px solid var(--res);padding:18px 22px}
+.cifra b{display:block;font:800 76px/1 var(--font-heading);color:var(--res);font-variant-numeric:tabular-nums}
+.cifra span{display:block;margin-top:8px;font-size:28px;line-height:1.3;color:var(--tinta)}
+.cifra.c1{border-top-color:var(--caso1)} .cifra.c1 b{color:var(--caso1)}
+.cifra.c2{border-top-color:var(--caso2)} .cifra.c2 b{color:var(--caso2)}
+
+/* capturas */
+figure.shot{margin:0}
+figure.shot img{display:block;width:100%;height:auto;border:2px solid var(--linea);border-radius:var(--radius-md,6px);cursor:zoom-in}
+figure.shot figcaption{font-size:25px;line-height:1.3;color:var(--tinta2);margin-top:8px}
+figure.shot figcaption b{color:var(--tinta)}
+.shot-alto img{max-height:640px;width:auto;margin:0 auto}
+.cap4 figure.shot img{max-height:285px;width:auto;margin:0 auto}
+.cap4 figure.shot figcaption{text-align:center}
+.shot-540 img{max-height:540px;width:auto;margin:0 auto}
+.shot-540 figcaption{max-width:840px;margin-left:auto;margin-right:auto}
+
+/* figuras */
+.svgbox{background:var(--panel);padding:14px 18px 16px}
+.svghd{font:700 var(--t-rotulo)/1.2 var(--font-body);color:var(--tinta2);margin:0 0 10px;display:flex;justify-content:space-between;gap:20px}
+.svghd .val{color:var(--res);text-transform:none;letter-spacing:0;font-variant-numeric:tabular-nums}
+.fig{display:block;width:100%;height:auto}
+.fig text{font-family:Archivo,system-ui,sans-serif}
+
+/* controles */
+.ctrl{display:grid;grid-template-columns:200px 1fr 150px;align-items:center;gap:18px;margin:10px 0;font-size:var(--t-peq)}
+.ctrl .v{font:600 var(--t-peq)/1 var(--font-body);text-align:right;font-variant-numeric:tabular-nums;color:var(--res)}
+.ctrl input[type=range]{width:100%;height:30px;cursor:pointer}
+
+/* tabla */
+table.tabla{border-collapse:collapse;width:100%;font-size:27px}
+table.tabla th,table.tabla td{border-bottom:2px solid var(--linea);padding:7px 12px;text-align:left;vertical-align:top}
+table.tabla th{font:700 24px/1.2 var(--font-body);color:var(--tinta2);border-bottom-color:var(--tinta)}
+table.tabla td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--res)}
+
+/* chips con ventana emergente */
+.prop{border-bottom:3px dotted var(--res);cursor:help;color:var(--tinta);font-weight:600}
+.prop:hover{background:var(--res-50)}
+.pop-src{display:none}
+.popover{position:absolute;z-index:40;max-width:900px;padding:24px 30px;font-size:30px;line-height:1.45}
+.popover h4{margin:0 0 8px;font:800 28px/1.2 var(--font-heading);color:var(--res)}
+.popover .cerrar{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;cursor:pointer;color:var(--tinta2)}
+.popover p:last-child{margin-bottom:0}
+
+/* pregunta en vivo */
+.pr-item{background:var(--panel);padding:16px 22px;border:2px solid var(--linea)}
+.pr-q{font-weight:600;margin-bottom:12px}
+.pr-opcs{display:flex;flex-wrap:wrap;gap:12px}
+.pr-opc{font:500 var(--t-peq)/1.2 var(--font-body);padding:10px 18px;background:var(--papel);border:2px solid var(--linea);cursor:pointer;color:var(--tinta)}
+.pr-opc.ok{border-color:var(--res);background:var(--res-50)}
+.pr-opc.mal{border-color:var(--mal);background:var(--mal-50)}
+.pr-fb{margin-top:12px;font-size:28px;min-height:1.2em}
+.pr-fb.ok{color:var(--tinta)} .pr-fb.mal{color:var(--mal)}
+
+/* enlaces de ejemplo */
+.enl{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.enl a{display:inline-block;font:600 27px/1 var(--font-body);padding:12px 18px;border:2px solid var(--res);background:var(--res-50);text-decoration:none;color:var(--tinta)}
+.enl a:hover{background:var(--primario-tinte)}
+
+/* cita */
+blockquote.cita{margin:0;border-left:9px solid var(--caso2);background:var(--panel);padding:22px 30px;font:500 40px/1.35 var(--font-heading);color:var(--tinta)}
+blockquote.cita cite{display:block;margin-top:14px;font:400 26px/1.3 var(--font-body);font-style:normal;color:var(--tinta2)}
+
+/* portada */
+.portada .sub{font-size:36px;max-width:1300px}
+.portada .autor{font-size:30px;color:var(--tinta2);margin-top:24px}
+.pt-shot{width:1000px;margin:0}
+.pt-shot img{display:block;width:100%;border:2px solid var(--linea);border-radius:var(--radius-md,6px)}
+.ayuda{position:absolute;bottom:84px;font-size:22px;color:var(--tinta2)}
+.ayuda kbd{font:600 20px/1 var(--font-body);border:2px solid var(--linea);padding:3px 8px;margin:0 2px;background:var(--panel)}
+
+/* QR */
+.qr{display:grid;grid-template-columns:260px 1fr;gap:26px;align-items:center;background:var(--panel);border:2px solid var(--linea);padding:18px}
+.qr svg{width:260px;height:260px;display:block;background:#fff}
+.qr p{margin:0;font-size:28px}
+.qr p b{display:block;font:800 32px/1.2 var(--font-heading);margin-bottom:6px}
+</style></head>
+<body>
+<div id="escenario">
+<span class="marca">Aprendizaje activo con IA · Fundamentación en Física</span>
+
+<dl class="siglas-def" hidden>
+  <dt>IA</dt><dd><b>Inteligencia artificial</b>: sistemas que generan texto, código o imágenes a partir de instrucciones en lenguaje natural. En el curso se usa Claude, de Anthropic.</dd>
+  <dt>HTML</dt><dd><b>HyperText Markup Language</b>: el lenguaje de las páginas web. Cada lección es un solo archivo HTML que abre cualquier navegador, sin instalar nada.</dd>
+  <dt>PDF</dt><dd><b>Portable Document Format</b>: formato de documento que se ve igual en cualquier equipo.</dd>
+  <dt>UdeA</dt><dd><b>Universidad de Antioquia</b>.</dd>
+  <dt>QR</dt><dd><b>Quick Response</b>: código de barras bidimensional que el celular lee con la cámara para abrir un enlace.</dd>
+</dl>
+
+<!-- ═════════════ INICIO ═════════════ -->
+<section class="diapositiva portada" data-seccion="Inicio" data-label="Aprendizaje activo con IA"
+  data-speaker-notes="Tiempo: 0:00–1:00. Presentación. Mensaje central en una frase: en un semestre, un profesor con un asistente de IA produjo el material interactivo completo de un curso de primer año, con actividades de aprendizaje activo, un banco de problemas y un sistema de calificación y autoevaluación. Todo es reutilizable para otros cursos, por ejemplo álgebra y trigonometría.">
+  <div>
+    <p class="ceja">Fundamentación en Física · 302133 · Universidad de Antioquia</p>
+    <h1>Aprender física haciendo</h1>
+    <div class="regla"></div>
+    <p class="sub">Un curso de primer año construido con inteligencia artificial: lecciones interactivas, aprendizaje activo, banco de exámenes y calificación asistida. Qué es, cómo funciona y cómo llevarlo a otros cursos.</p>
+    <p class="autor">Diego Restrepo · Instituto de Física</p>
+  </div>
+  <figure class="pt-shot"><img src="img/c4-ebc.webp" alt="Diapositiva de la lección de electromagnetismo: deducción de E = cB con un explorador interactivo"></figure>
+  <p class="ayuda"><kbd>→</kbd> siguiente &nbsp;·&nbsp; <kbd>↓</kbd> pasos &nbsp;·&nbsp; <kbd>F</kbd> pantalla completa</p>
+</section>
+
+<section class="diapositiva" data-seccion="Inicio" id="dp-cifras" data-label="Un semestre en cifras"
+  data-speaker-notes="Tiempo: 1:00–2:30. Las cifras son del repositorio público del curso (diciembre de 2026). Cinco lecciones: capítulos 0 a 4. 306 diapositivas de contenido, 48 actividades de aprendizaje activo con formulario de Google, 11 prácticas numéricas autocalificadas, más de 140 controles interactivos (deslizadores) y más de 70 ventanas emergentes de explicación. 34 problemas de examen con solución en el banco. Insistir: no es un curso piloto de laboratorio, es el curso regular del semestre.">
+  <p class="ceja">Inicio · Lo que se construyó</p>
+  <h2 class="titulo">Un semestre, un profesor y un asistente de IA</h2>
+  <div class="cifras">
+    <div class="cifra"><b>5</b><span>lecciones interactivas, una por capítulo, publicadas en la web</span></div>
+    <div class="cifra"><b>306</b><span>diapositivas de contenido con fórmulas, figuras y pasos</span></div>
+    <div class="cifra c2"><b>48</b><span>actividades de aprendizaje activo con formulario de Google</span></div>
+    <div class="cifra c1"><b>140+</b><span>controles interactivos: deslizadores, arrastres, simulaciones</span></div>
+    <div class="cifra frag"><b>70+</b><span>ventanas emergentes que explican términos, símbolos y siglas</span></div>
+    <div class="cifra frag"><b>11</b><span>prácticas numéricas que se califican solas</span></div>
+    <div class="cifra c2 frag"><b>34</b><span>problemas de examen con solución en un banco reutilizable</span></div>
+    <div class="cifra c1 frag"><b>2</b><span>calificadores con modo profesor y modo estudiante (parciales 2 y 3)</span></div>
+  </div>
+  <p class="nota frag" style="margin-top:22px">Todo vive en repositorios públicos y se abre desde el celular o el computador, sin instalar nada: <a href="https://restrepo.github.io/fundamentacion_en_fisica/">restrepo.github.io/fundamentacion_en_fisica</a>.</p>
+</section>
+
+<!-- ═════════════ LA TECNOLOGÍA ═════════════ -->
+<section class="diapositiva" data-seccion="La tecnología" id="dp-flujo" data-label="De las notas a la lección"
+  data-speaker-notes="Tiempo: 2:30–4:30. Explicar la cadena. 1) El profesor escribe sus notas de clase en LaTeX (Overleaf), como siempre. 2) Una skill es un paquete de instrucciones, plantillas y programas que le enseña a Claude a hacer una tarea de una forma fija y verificable; la nuestra se llama leccion-a-deck. 3) Claude lee el capítulo y produce la fuente de la lección; un programa la convierte en un único archivo web con navegación, fórmulas y actividades; otro programa la revisa en un navegador automático (cero errores de fórmulas, cero errores de página) antes de publicarla. 4) GitHub Pages la publica gratis. El profesor revisa y pide cambios en lenguaje natural: «agrega una actividad sobre la tercera ley», «esta ecuación no cabe».">
+  <p class="ceja">La tecnología · La cadena de producción</p>
+  <h2 class="titulo">De las notas de clase a la lección interactiva</h2>
+  <svg class="fig" viewBox="0 0 2140 430" role="img" aria-label="Notas en LaTeX, Claude con la skill, lección web verificada, estudiantes">
+    <defs><marker id="fl-f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--tinta2)"/></marker></defs>
+    <g style="fill:var(--panel);stroke:var(--linea);stroke-width:3">
+      <rect x="10" y="40" width="440" height="330" rx="8"/>
+      <rect x="570" y="40" width="440" height="330" rx="8" style="fill:var(--res-50);stroke:var(--res);stroke-width:4"/>
+      <rect x="1130" y="40" width="440" height="330" rx="8"/>
+      <rect x="1690" y="40" width="440" height="330" rx="8"/>
+    </g>
+    <g style="stroke:var(--tinta2);stroke-width:4;fill:none">
+      <path d="M455 205H560" marker-end="url(#fl-f)"/><path d="M1015 205H1120" marker-end="url(#fl-f)"/><path d="M1575 205H1680" marker-end="url(#fl-f)"/>
+    </g>
+    <g style="font-family:Archivo,system-ui,sans-serif">
+      <text x="230" y="110" text-anchor="middle" style="font-size:40px;font-weight:800;fill:var(--tinta)">1 · Notas de clase</text>
+      <text x="230" y="170" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">LaTeX en Overleaf,</text>
+      <text x="230" y="210" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">sincronizado con GitHub.</text>
+      <text x="230" y="270" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">El profesor escribe</text>
+      <text x="230" y="310" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">como siempre.</text>
+      <text x="790" y="110" text-anchor="middle" style="font-size:40px;font-weight:800;fill:var(--res)">2 · Claude + skill</text>
+      <text x="790" y="170" text-anchor="middle" style="font-size:29px;fill:var(--tinta)">Lee el capítulo y escribe</text>
+      <text x="790" y="210" text-anchor="middle" style="font-size:29px;fill:var(--tinta)">la lección: figuras, pasos,</text>
+      <text x="790" y="250" text-anchor="middle" style="font-size:29px;fill:var(--tinta)">actividades y notas para</text>
+      <text x="790" y="290" text-anchor="middle" style="font-size:29px;fill:var(--tinta)">el profesor.</text>
+      <text x="1350" y="110" text-anchor="middle" style="font-size:40px;font-weight:800;fill:var(--tinta)">3 · Construir y verificar</text>
+      <text x="1350" y="170" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">Un solo archivo web.</text>
+      <text x="1350" y="210" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">Un navegador automático</text>
+      <text x="1350" y="250" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">revisa fórmulas, botones</text>
+      <text x="1350" y="290" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">y errores de cada página.</text>
+      <text x="1910" y="110" text-anchor="middle" style="font-size:40px;font-weight:800;fill:var(--tinta)">4 · Estudiantes</text>
+      <text x="1910" y="170" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">Publicada gratis en</text>
+      <text x="1910" y="210" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">GitHub Pages: celular,</text>
+      <text x="1910" y="250" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">tableta o computador,</text>
+      <text x="1910" y="290" text-anchor="middle" style="font-size:29px;fill:var(--tinta2)">incluso sin internet.</text>
+    </g>
+  </svg>
+  <div class="g2" style="margin-top:22px">
+    <div class="caja frag"><p>Una <span class="prop" data-pop="pop-skill">skill</span> es un paquete de instrucciones, plantillas y programas que le enseña a Claude a hacer una tarea <strong>siempre de la misma forma</strong>. La del curso se llama <code>leccion-a-deck</code>.</p></div>
+    <div class="caja c2 frag"><p>El profesor revisa y pide cambios en lenguaje natural: «agrega una actividad sobre acción y reacción», «esta ecuación no cabe, pártela». Cada cambio queda guardado en <span class="prop" data-pop="pop-github">GitHub</span>.</p></div>
+  </div>
+  <div class="pop-src" id="pop-skill" style="display:none"><h4>Skill</h4><p>Carpeta con un archivo de instrucciones y, si hace falta, programas y plantillas. Claude la carga cuando la tarea lo pide. El curso usa cinco: lecciones, metodologías activas, banco de exámenes, calificador y correos al curso. Se pueden compartir con todos los profesores de una organización.</p></div>
+  <div class="pop-src" id="pop-github" style="display:none"><h4>GitHub y GitHub Pages</h4><p>GitHub guarda cada versión del material y quién la cambió. GitHub Pages publica los archivos como un sitio web gratuito: el enlace del curso es el mismo todo el semestre.</p></div>
+</section>
+
+<section class="diapositiva" data-seccion="La tecnología" id="dp-capitulos" data-label="Cuatro capítulos, cuatro lecciones"
+  data-speaker-notes="Tiempo: 4:30–6:00. Una captura real de cada capítulo de las notas. Cap. 1: vectores que el estudiante arrastra. Cap. 2: el factor de Lorentz con un deslizador y casos reales (GPS, muón cósmico). Cap. 3: el algoritmo numérico que integra la ley de la fuerza, con su diagrama de flujo. Cap. 4: la relación E = cB deducida con la ley de Faraday y un frente de onda que el estudiante mueve. Abrir una lección en vivo si hay tiempo (los enlaces están en los pies de figura). Clic en una imagen la amplía.">
+  <p class="ceja">La tecnología · El ejemplo: las notas de clase del curso</p>
+  <h2 class="titulo">Cuatro capítulos de las notas, cuatro lecciones</h2>
+  <div class="g2 cap4" style="gap:20px 40px">
+    <figure class="shot"><img src="img/c1-a.webp" alt="Capítulo 1: suma de vectores que se arrastran"><figcaption><b>Cap. 1 · Preliminares.</b> Vectores que se arrastran con el dedo. <a href="https://restrepo.github.io/fundamentacion_en_fisica/lecciones/capitulo-1-preliminares.html#/4">Abrir ↗</a></figcaption></figure>
+    <figure class="shot"><img src="img/c2-a.webp" alt="Capítulo 2: el factor de Lorentz con un deslizador"><figcaption><b>Cap. 2 · Relatividad especial.</b> El factor de Lorentz, del GPS al muón cósmico. <a href="https://restrepo.github.io/fundamentacion_en_fisica/lecciones/capitulo-2-relatividad-especial.html#/5">Abrir ↗</a></figcaption></figure>
+    <figure class="shot"><img src="img/c3-a.webp" alt="Capítulo 3: algoritmo de integración con diagrama de flujo"><figcaption><b>Cap. 3 · Dinámica newtoniana.</b> La ley de la fuerza resuelta paso a paso por computador. <a href="https://restrepo.github.io/fundamentacion_en_fisica/lecciones/capitulo-3-dinamica-newtoniana.html#/6">Abrir ↗</a></figcaption></figure>
+    <figure class="shot"><img src="img/c4-ebc.webp" alt="Capítulo 4: E = cB con un frente de onda que se mueve"><figcaption><b>Cap. 4 · Electromagnetismo.</b> \(E = cB\) con un frente de onda que el estudiante mueve. <a href="https://restrepo.github.io/fundamentacion_en_fisica/lecciones/capitulo-4-electromagnetismo.html#/53">Abrir ↗</a></figcaption></figure>
+  </div>
+</section>
+
+<!-- ═════════════ APRENDIZAJE ACTIVO ═════════════ -->
+<section class="diapositiva" data-seccion="Aprendizaje activo" id="dp-evidencia" data-label="Por qué aprendizaje activo"
+  data-speaker-notes="Tiempo: 6:00–8:00. Hacer la pregunta al público ANTES de revelar: pedir que voten levantando la mano por cada opción, luego hacer clic en la opción más votada. Respuesta: 1,5 veces (Freeman et al., 2014, PNAS, 225 estudios: pérdida de 33,8 % en clase magistral frente a 21,8 % en clase activa; notas 0,47 desviaciones estándar mejores). Hake (1998, 6542 estudiantes de mecánica en 62 cursos): ganancia normalizada 0,48 con compromiso interactivo frente a 0,23 en clase tradicional. Esta misma dinámica (votar, discutir, volver a votar) es la que hacen los estudiantes en cada actividad.">
+  <p class="ceja">Aprendizaje activo · La evidencia</p>
+  <h2 class="titulo">Por qué el estudiante tiene que hacer el razonamiento</h2>
+  <div class="g2-40">
+    <div class="pr-item" id="vivo">
+      <p class="pr-q">Pregunta para ustedes: en ciencias, ingeniería y matemáticas, perder el curso con clase magistral es, frente a la clase activa…</p>
+      <div class="pr-opcs">
+        <button type="button" class="pr-opc" data-o="a">igual de probable</button>
+        <button type="button" class="pr-opc" data-o="b">1,5 veces más probable</button>
+        <button type="button" class="pr-opc" data-o="c">3 veces más probable</button>
+        <button type="button" class="pr-opc" data-o="d">10 veces más probable</button>
+      </div>
+      <p class="pr-fb" id="vivo-fb"></p>
+    </div>
+    <div class="pila">
+      <div class="caja frag"><h3>Freeman et al. (2014)</h3><p>225 estudios de ciencias, ingeniería y matemáticas. Con clase activa la pérdida baja de <strong>33,8 %</strong> a <strong>21,8 %</strong>, y las notas suben 0,47 desviaciones estándar.</p></div>
+      <div class="caja c1 frag"><h3>Hake (1998)</h3><p>6542 estudiantes de mecánica en 62 cursos. Lo aprendido de lo que faltaba por aprender: <strong>48 %</strong> con métodos interactivos, <strong>23 %</strong> con clase tradicional.</p></div>
+      <p class="nota frag">Lo que acaban de hacer, votar antes de ver la respuesta, es exactamente lo que hacen los estudiantes en cada actividad.</p>
+    </div>
+  </div>
+</section>
+
+<section class="diapositiva" data-seccion="Aprendizaje activo" id="dp-pares" data-label="Instrucción entre pares con formulario"
+  data-speaker-notes="Tiempo: 8:00–9:30. Instrucción entre pares (Mazur, Harvard). 1) Cada estudiante piensa solo un minuto y vota en el formulario de Google desde su celular, sin ver la respuesta. 2) Discute dos minutos con su compañero y trata de convencerlo con un argumento físico. 3) Vota de nuevo. 4) En la diapositiva comprueba su respuesta y lee la explicación. El profesor ve en vivo la distribución de votos: si menos del 35 % acierta, vuelve a explicar; si más del 70 %, avanza. Cada opción incorrecta corresponde a una idea previa documentada en la investigación.">
+  <p class="ceja">Aprendizaje activo · En el aula</p>
+  <h2 class="titulo">Votar, discutir, volver a votar</h2>
+  <div class="g2-60">
+    <figure class="shot"><img src="img/c2-simul.webp" alt="Actividad en parejas: dos luces en un cohete"><figcaption><b>Actividad en parejas, cap. 2.</b> Las cuatro opciones son errores que los estudiantes cometen de verdad. El botón «Votar en el formulario» abre el formulario de Google dentro de la lección.</figcaption></figure>
+    <div class="pila">
+      <ol class="pasos">
+        <li class="frag"><strong>Piensa solo</strong> un minuto y vota en el formulario desde el celular.</li>
+        <li class="frag"><strong>Discute</strong> dos minutos con un compañero: convéncelo con un argumento físico.</li>
+        <li class="frag"><strong>Vota de nuevo</strong>.</li>
+        <li class="frag"><strong>Comprueba</strong> en la diapositiva y lee la explicación.</li>
+      </ol>
+      <div class="caja c2 frag"><p>El profesor ve los votos en vivo y decide: si acierta menos del 35 %, explica otra vez; si acierta más del 70 %, avanza. La skill de <span class="prop" data-pop="pop-metod">metodologías activas</span> dice qué actividad poner y dónde.</p></div>
+    </div>
+  </div>
+  <div class="pop-src" id="pop-metod" style="display:none"><h4>Skill «metodologías activas»</h4><p>Reúne la investigación sobre instrucción entre pares, clases demostrativas interactivas, tutoriales y aula invertida, y las ideas previas documentadas de cada tema. Audita una lección: dice qué ideas previas no tienen actividad, qué tramos son demasiado largos sin participación y qué ecuaciones tienen símbolos sin explicar.</p></div>
+</section>
+
+<section class="diapositiva" data-seccion="Aprendizaje activo" id="dp-tipos" data-label="Tres tipos de actividad"
+  data-speaker-notes="Tiempo: 9:30–10:30. Tres tipos de actividad, todas conectadas a formularios de Google, que ya identifican al estudiante por su cuenta institucional. En parejas (29 en el curso), individuales (14) y con entrega por captura (5): el estudiante resuelve en la diapositiva, la comprueba con un botón que colorea lo correcto en verde y lo incorrecto en rojo, y envía una imagen de su trabajo. Esa imagen es evidencia escrita del razonamiento, útil para la nota de seguimiento.">
+  <p class="ceja">Aprendizaje activo · Con formularios de Google</p>
+  <h2 class="titulo">Tres tipos de actividad, 48 en total</h2>
+  <div class="g2" style="gap:36px">
+    <figure class="shot"><img src="img/c4-coulomb.webp" alt="Actividad de la ley de Coulomb con respuestas y explicaciones"><figcaption><b>En parejas (29) e individuales (14).</b> Al elegir, la lección marca ✓ o ✗ y muestra por qué. Pista y explicación con un clic.</figcaption></figure>
+    <figure class="shot"><img src="img/c4-nc.webp" alt="Actividad con entrega: tabla de equivalencias de unidades"><figcaption><b>Con entrega por captura (5).</b> El estudiante completa la tabla, pulsa «✓ Comprobar» y envía una imagen de su trabajo por el formulario.</figcaption></figure>
+  </div>
+  <p class="nota frag" style="margin-top:18px">Los formularios ya identifican al estudiante con su cuenta institucional: el profesor recibe los votos y las capturas ordenados, sin papel.</p>
+</section>
+
+<section class="diapositiva" data-seccion="Aprendizaje activo" id="dp-experiencia" data-label="La experiencia de los estudiantes"
+  data-speaker-notes="Tiempo: 10:30–11:30. Contar la experiencia en primera persona. La retroalimentación de los estudiantes sobre las lecciones y las actividades interactivas ha sido muy positiva: estudian a su ritmo, desde el celular, repiten las actividades y reciben retroalimentación inmediata. Dato observable: tras el tercer parcial, 8 estudiantes enviaron voluntariamente la conversación de autoevaluación con la IA en los cinco días siguientes. Matiz útil para directivos (Deslauriers et al., 2019): en clase activa los estudiantes a veces sienten que aprenden menos aunque aprenden más; por eso conviene medir con pruebas de entrada y salida, no solo con encuestas. Si hay citas textuales de estudiantes, este es el lugar para leerlas.">
+  <p class="ceja">Aprendizaje activo · La voz de los estudiantes</p>
+  <h2 class="titulo">La experiencia de cada estudiante es muy positiva</h2>
+  <div class="g2-60">
+    <div class="pila">
+      <blockquote class="cita">La retroalimentación de los estudiantes sobre las lecciones y las actividades interactivas ha sido muy positiva: estudian a su ritmo, repiten las actividades y saben al instante si su razonamiento es correcto.<cite>Diego Restrepo, profesor del curso</cite></blockquote>
+      <div class="caja c1 frag"><p><strong>Participación voluntaria:</strong> después del tercer parcial, <strong>8 estudiantes</strong> enviaron por su cuenta la conversación en la que revisaron su examen con la IA, en los cinco días siguientes.</p></div>
+    </div>
+    <div class="pila">
+      <div class="caja frag"><h3>Por qué funciona</h3>
+        <ul class="lista">
+          <li>Retroalimentación inmediata en cada actividad.</li>
+          <li>El mismo material en clase, en el bus y antes del examen.</li>
+          <li>Cada término, símbolo y sigla se explica con un toque.</li>
+        </ul></div>
+      <p class="nota frag">La investigación advierte que en clase activa los estudiantes a veces <em>sienten</em> que aprenden menos aunque aprenden más (Deslauriers et al., 2019). Por eso el sistema incluye pruebas de entrada y salida para medirlo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ CALIDAD ═════════════ -->
+<section class="diapositiva" data-seccion="Calidad" id="dp-calidad" data-label="Calidad del resultado"
+  data-speaker-notes="Tiempo: 11:30–13:00. Calidad: 1) Fórmulas con la tipografía de un libro de texto (LaTeX con MathJax), que funcionan sin internet. 2) Cada ecuación explica sus símbolos: en la diapositiva o en una ventana «¿Qué es cada símbolo?» con significado y unidad (en la captura está abierta). 3) Cada sigla (fem, SI, LHC…) se subraya sola y abre su significado. 4) Antes de publicar, un programa recorre todas las diapositivas en un navegador automático y exige cero errores de fórmulas y cero errores de página. 5) Convenciones del curso aplicadas siempre: español de Colombia, coma decimal, la misma notación de las notas. Hacer clic en la palabra «skill» o «GitHub» de la diapositiva 3 si quieren ver las ventanas en vivo.">
+  <p class="ceja">Calidad · Lo que el estudiante ve</p>
+  <h2 class="titulo">Calidad de libro de texto, en el celular</h2>
+  <div class="g2-60">
+    <figure class="shot"><img src="img/c4-ebc-pop.webp" alt="Ventana emergente «¿Qué es cada símbolo?» abierta sobre la diapositiva de E = cB"><figcaption><b>Ventana «¿Qué es cada símbolo?»</b> abierta: cada símbolo de la ecuación con su significado y su unidad.</figcaption></figure>
+    <div class="pila">
+      <div class="caja frag"><h3>Fórmulas como en un libro</h3><p>Escritas en LaTeX, el estándar de la física y las matemáticas, por ejemplo \(\Delta\Phi_B = B\,h\,c\,\Delta t\). Se ven bien incluso sin internet.</p></div>
+      <div class="caja c1 frag"><h3>Nada queda sin explicar</h3><p>Cada símbolo y cada sigla, como SI o fem, abre su explicación con un toque.</p></div>
+      <div class="caja c2 frag"><h3>Control de calidad automático</h3><p>Antes de publicar, un navegador automático recorre todas las diapositivas: cero errores de fórmulas, cero errores de página.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ EVALUACIÓN ═════════════ -->
+<section class="diapositiva" data-seccion="Evaluación" id="dp-banco" data-label="Banco de problemas"
+  data-speaker-notes="Tiempo: 13:00–14:30. Banco de problemas en formato xsim (paquete de LaTeX). Cada problema guarda su enunciado, su solución, sus puntos y sus etiquetas. Hoy hay 34 problemas de los tres parciales: 14 salieron en los exámenes y 20 quedaron en el banco. Con una frase («arma un quiz de repaso con la montaña rusa eléctrica y la línea roja del hidrógeno, con soluciones») Claude arma el examen o el taller en PDF, con o sin soluciones, listo para imprimir o para Overleaf. La captura es real: un quiz armado así. El mismo examen alimenta el calificador de la diapositiva siguiente.">
+  <p class="ceja">Evaluación · Exámenes</p>
+  <h2 class="titulo">Un banco de problemas que crece cada semestre</h2>
+  <div class="g2-40">
+    <figure class="shot shot-alto"><img src="img/banco-quiz.webp" alt="Quiz de repaso armado desde el banco, con solución"><figcaption><b>Quiz armado desde el banco</b>, con su solución, en menos de un minuto.</figcaption></figure>
+    <div class="pila">
+      <table class="tabla">
+        <tr><th>Banco del curso</th><th style="text-align:right">Problemas</th></tr>
+        <tr><td>Parcial 1 · preliminares y relatividad</td><td class="n">8</td></tr>
+        <tr><td>Parcial 2 · dinámica newtoniana</td><td class="n">17</td></tr>
+        <tr><td>Parcial 3 · electromagnetismo</td><td class="n">9</td></tr>
+        <tr><td><strong>Total</strong>: 14 en exámenes y 20 de reserva</td><td class="n">34</td></tr>
+      </table>
+      <div class="caja frag"><p>Cada problema guarda su <strong>enunciado, solución, puntos y etiquetas</strong>. Un problema pasa del banco al examen cambiando una etiqueta.</p></div>
+      <div class="caja c2 frag"><p>El profesor pide en una frase: «arma un quiz con estos dos problemas, con soluciones». Recibe el PDF listo para imprimir, o el archivo para editarlo en Overleaf.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="diapositiva" data-seccion="Evaluación" id="dp-calificador" data-label="El calificador: dos caras"
+  data-speaker-notes="Tiempo: 14:30–16:00. A partir del mismo documento del examen con soluciones, una skill construye una página web, el calificador, con dos modos. Modo profesor: se suben las fotos de las páginas del examen; Claude lee la letra del estudiante, asigna puntos por apartado según la rúbrica, transcribe lo que escribió y justifica cada puntaje. El profesor corrige cualquier puntaje y la nota se recalcula. Modo estudiante: una guía de cinco pasos que funciona con cuentas gratuitas. En el tercer parcial los estudiantes subieron sus fotos con un formulario de Google y los siete exámenes recibidos se calificaron en una sola sesión, con una página de resultados por estudiante.">
+  <p class="ceja">Evaluación · Calificación asistida</p>
+  <h2 class="titulo">Del documento del examen a un calificador con dos caras</h2>
+  <div class="g2" style="gap:36px">
+    <figure class="shot shot-540"><img src="img/cal-profesor.webp" alt="Calificador, modo profesor: páginas del examen y rúbrica"><figcaption><b>Modo profesor.</b> Se suben las fotos del examen; Claude propone los puntos de cada apartado con su justificación, y el profesor los corrige.</figcaption></figure>
+    <figure class="shot shot-540"><img src="img/cal-estudiante.webp" alt="Calificador, modo estudiante: guía de cinco pasos"><figcaption><b>Modo estudiante.</b> Cinco pasos para revisar el propio examen con una IA, también con cuentas gratuitas.</figcaption></figure>
+  </div>
+  <p class="nota frag" style="margin-top:16px">Se construye solo a partir del LaTeX del examen: enunciados, soluciones y rúbrica. En el tercer parcial, los exámenes recibidos por formulario se calificaron en una sola sesión.</p>
+</section>
+
+<section class="diapositiva" data-seccion="Evaluación" id="dp-coincide" data-label="¿Califica como el profesor?"
+  data-speaker-notes="Tiempo: 16:00–17:00. La pregunta obvia: ¿califica bien? En el segundo parcial el profesor calificó por su cuenta, sin mirar la propuesta de Claude, y luego comparó: las notas coincidieron bastante bien. La nota de Claude es una propuesta: la oficial la pone el profesor. Lo que se ahorra es el tiempo de leer y transcribir; lo que se gana es una justificación escrita por apartado que el estudiante puede leer. Si se quiere un dato cuantitativo, el siguiente paso es comparar sistemáticamente (diferencia media por estudiante) en un piloto.">
+  <p class="ceja">Evaluación · Confiabilidad</p>
+  <h2 class="titulo">¿Califica como el profesor?</h2>
+  <div class="g2-60">
+    <div class="pila">
+      <blockquote class="cita">Debo decirte que la calificación que yo hice independientemente coincidió bastante bien con la tuya.<cite>El profesor del curso, al comparar su calificación del segundo parcial con la propuesta de Claude</cite></blockquote>
+      <div class="caja c1 frag"><p>La nota de la IA es una <strong>propuesta</strong>: el profesor revisa cada apartado y pone la nota oficial.</p></div>
+    </div>
+    <div class="pila">
+      <div class="caja frag"><h3>Qué ahorra</h3><p>El tiempo de leer, transcribir y sumar. El profesor dedica ese tiempo a los casos dudosos.</p></div>
+      <div class="caja c2 frag"><h3>Qué agrega</h3><p>Una justificación escrita por apartado: qué escribió el estudiante, qué faltó y por qué tiene ese puntaje.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="diapositiva" data-seccion="Evaluación" id="dp-autoeval" data-label="Autoevaluación con la IA que el estudiante elija"
+  data-speaker-notes="Tiempo: 17:00–18:00. El modo estudiante copia unas instrucciones con los enunciados, las soluciones, la rúbrica y las reglas de escritura matemática. El estudiante las pega en el asistente que prefiera (Claude, Gemini o ChatGPT; funciona con cuentas gratuitas), adjunta las fotos de su examen y conversa: por qué perdió puntos, cómo se resolvía, qué repasar. Las instrucciones piden a la IA transcribir primero lo que escribió el estudiante, literalmente, y no exigir unidades en los pasos intermedios. Los tres enlaces son conversaciones reales de un estudiante del segundo parcial, compartidas como ejemplo. En el tercer parcial, 8 estudiantes enviaron su conversación y el profesor la tuvo en cuenta en la nota definitiva.">
+  <p class="ceja">Evaluación · Autoevaluación</p>
+  <h2 class="titulo">Cada estudiante revisa su examen con la IA que prefiera</h2>
+  <div class="g2-60">
+    <div class="pila">
+      <ol class="pasos">
+        <li>Copia las instrucciones del calificador: enunciados, soluciones, rúbrica y reglas para escribir las fórmulas.</li>
+        <li class="frag">Las pega en <strong>Claude, Gemini o ChatGPT</strong>, también con cuenta gratuita, y adjunta las fotos de su examen.</li>
+        <li class="frag">La IA transcribe lo que él escribió y luego lo evalúa con la rúbrica del profesor.</li>
+        <li class="frag">Conversa: por qué perdió puntos, cómo se resolvía, qué repasar.</li>
+      </ol>
+      <div class="caja c1 frag"><p>Tercer parcial: <strong>8 estudiantes</strong> enviaron su conversación de autoevaluación, que el profesor tuvo en cuenta en la nota definitiva.</p></div>
+    </div>
+    <div class="pila">
+      <div class="caja"><h3>Conversaciones reales del segundo parcial</h3><p>Un mismo estudiante, con las mismas instrucciones, en los tres asistentes:</p>
+        <div class="enl">
+          <a href="https://claude.ai/share/c8dca1b5-0535-426b-b8ad-3040762d40e1">Claude ↗</a>
+          <a href="https://share.gemini.google/Dw9IhLY834AC">Gemini ↗</a>
+          <a href="https://chatgpt.com/share/6aed1be8-b290-83e8-a2e3-c76cd58fa384">ChatGPT ↗</a>
+        </div></div>
+      <p class="nota frag">La guía del estudiante del tercer parcial está abierta para quien tenga el enlace: <a href="https://claude.ai/artifact/FeRKRs6K1XcyxhQRbPHddu#estudiante">calificador, modo estudiante ↗</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ PROPUESTA ═════════════ -->
+<section class="diapositiva" data-seccion="Propuesta" id="dp-algebra" data-label="Llevarlo a álgebra y trigonometría"
+  data-speaker-notes="Tiempo: 18:00–19:00. El sistema no depende de la física: depende de tener notas de clase y un profesor que las conozca. Ejemplo en vivo: mover el ángulo del círculo unitario. Así se vería un explorador de trigonometría, hecho con la misma tecnología. Actividades naturales para primer semestre: ideas previas muy documentadas en álgebra (pensar que (a+b)² = a²+b², cancelar términos en lugar de factores, confundir sen(2x) con 2 sen x), justo el tipo de distractor que usan las preguntas de instrucción entre pares.">
+  <p class="ceja">Propuesta · Otros cursos</p>
+  <h2 class="titulo">Lo mismo para álgebra y trigonometría</h2>
+  <div class="g2-40">
+    <figure class="svgbox" style="margin:0">
+      <div class="svghd"><span>Explorador: el círculo unitario</span><span class="val" id="tr-lect"></span></div>
+      <div id="tr-fig"></div>
+      <label class="ctrl"><span>Ángulo \(\theta\)</span><input type="range" id="tr-t" min="0" max="360" step="1" value="40"><span class="v" id="tr-tv"></span></label>
+    </figure>
+    <div class="pila">
+      <p>Un punto que gira en el círculo de radio 1: su coordenada horizontal es \(\cos\theta\) y la vertical, \(\operatorname{sen}\theta\), de modo que \(\cos^{2}\theta + \operatorname{sen}^{2}\theta = 1\) para todo ángulo \(\theta\).</p>
+      <div class="caja frag"><h3>Actividades contra errores clásicos</h3>
+        <ul class="lista">
+          <li>\((a+b)^{2} = a^{2} + b^{2}\)</li>
+          <li>Cancelar términos en lugar de factores: \(\dfrac{x+3}{x} = 3\)</li>
+          <li>\(\operatorname{sen} 2x = 2\operatorname{sen} x\)</li>
+        </ul>
+        <p class="nota" style="margin-top:8px">Cada uno es la opción equivocada de una pregunta para votar en parejas.</p></div>
+      <div class="caja c2 frag"><p>Lo único específico del curso son las <strong>notas de clase</strong>. Las skills, la plantilla de exámenes y el calificador sirven igual.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="diapositiva" data-seccion="Propuesta" id="dp-replicar" data-label="Cómo se replica"
+  data-speaker-notes="Tiempo: 19:00–20:00. Propuesta concreta. Kit de curso: un repositorio plantilla en GitHub que cualquier profesor copia con un botón; una skill de arranque que pregunta el curso, el nivel y los capítulos y produce la primera lección y un examen de muestra; las skills compartidas para toda la organización con un plan institucional de Claude; las plantillas de Overleaf para notas y exámenes. Costos: licencias de Claude para los profesores participantes y tiempo docente para revisar el material; GitHub Pages, Google Forms y Overleaf básico son gratuitos. Piloto sugerido: un semestre, dos o tres cursos de primer semestre (álgebra, trigonometría), medido con pruebas de entrada y salida y una encuesta a los estudiantes.">
+  <p class="ceja">Propuesta · Inversión</p>
+  <h2 class="titulo">Un kit para que cualquier profesor lo replique</h2>
+  <div class="g2-60">
+    <div class="g2" style="gap:22px">
+      <div class="caja"><h3>Plantilla de curso</h3><p>Repositorio de GitHub que se copia con un botón. Publica y verifica las lecciones solo, en cada cambio.</p></div>
+      <div class="caja c1"><h3>Asistente de arranque</h3><p>Una skill pregunta el curso, el nivel y los capítulos, y entrega la primera lección y un examen de muestra.</p></div>
+      <div class="caja c2"><h3>Skills institucionales</h3><p>Con un plan institucional de Claude, las skills se instalan una vez para todos los profesores.</p></div>
+      <div class="caja"><h3>Plantillas de Overleaf</h3><p>Una para las notas de clase y otra para los exámenes con banco de problemas.</p></div>
+    </div>
+    <div class="pila">
+      <table class="tabla">
+        <tr><th>Qué requiere</th><th>Costo</th></tr>
+        <tr><td>Licencias de Claude para los profesores</td><td>suscripción</td></tr>
+        <tr><td>Tiempo docente para revisar el material</td><td>horas de descarga</td></tr>
+        <tr><td>GitHub Pages, formularios de Google, Overleaf básico</td><td>gratuito</td></tr>
+      </table>
+      <div class="kf frag" style="font-size:32px;text-align:left"><strong>Piloto sugerido:</strong> un semestre, dos o tres cursos de primer semestre, medido con pruebas de entrada y salida y una encuesta a los estudiantes.</div>
+    </div>
+  </div>
+</section>
+
+<section class="diapositiva" data-seccion="Propuesta" id="dp-enlaces" data-label="Para explorar"
+  data-speaker-notes="Cierre y preguntas. Invitar a escanear los códigos: la página del curso con las cinco lecciones y esta misma presentación. Todo es público.">
+  <p class="ceja">Propuesta · Para explorar</p>
+  <h2 class="titulo">Todo es público: ábranlo desde el celular</h2>
+  <div class="g2">
+    <div class="qr"><svg viewBox="0 0 37 37" role="img" aria-label="Código QR de https://restrepo.github.io/fundamentacion_en_fisica/" shape-rendering="crispEdges"><path d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM24 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM28 3h1v1h-1zM34 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM18 7h1v1h-1zM20 7h1v1h-1zM22 7h1v1h-1zM24 7h1v1h-1zM28 7h1v1h-1zM34 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM17 10h1v1h-1zM22 10h1v1h-1zM29 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM13 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM28 11h1v1h-1zM31 11h1v1h-1zM34 11h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM34 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM33 13h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM11 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM28 14h1v1h-1zM29 14h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM33 15h1v1h-1zM34 15h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM32 16h1v1h-1zM34 16h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM11 17h1v1h-1zM15 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM31 17h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM25 18h1v1h-1zM28 18h1v1h-1zM29 18h1v1h-1zM31 18h1v1h-1zM33 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM26 19h1v1h-1zM27 19h1v1h-1zM28 19h1v1h-1zM31 19h1v1h-1zM34 19h1v1h-1zM3 20h1v1h-1zM5 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM32 20h1v1h-1zM34 20h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM4 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM19 22h1v1h-1zM22 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM33 22h1v1h-1zM34 22h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM29 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM34 23h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM5 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM31 24h1v1h-1zM34 24h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM21 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM31 25h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM8 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM34 26h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM17 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM30 27h1v1h-1zM34 27h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM34 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM18 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM2 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM19 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM25 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM34 30h1v1h-1zM2 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM11 31h1v1h-1zM18 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM25 31h1v1h-1zM27 31h1v1h-1zM29 31h1v1h-1zM30 31h1v1h-1zM31 31h1v1h-1zM33 31h1v1h-1zM34 31h1v1h-1zM2 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM18 32h1v1h-1zM19 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1zM33 32h1v1h-1zM34 32h1v1h-1zM2 33h1v1h-1zM8 33h1v1h-1zM11 33h1v1h-1zM14 33h1v1h-1zM15 33h1v1h-1zM16 33h1v1h-1zM17 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM25 33h1v1h-1zM27 33h1v1h-1zM28 33h1v1h-1zM29 33h1v1h-1zM30 33h1v1h-1zM31 33h1v1h-1zM2 34h1v1h-1zM3 34h1v1h-1zM4 34h1v1h-1zM5 34h1v1h-1zM6 34h1v1h-1zM7 34h1v1h-1zM8 34h1v1h-1zM10 34h1v1h-1zM11 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM18 34h1v1h-1zM22 34h1v1h-1zM26 34h1v1h-1zM27 34h1v1h-1zM29 34h1v1h-1zM30 34h1v1h-1zM31 34h1v1h-1zM34 34h1v1h-1z" fill="#000"/></svg><p><b>Lecciones del curso</b>Las cinco lecciones interactivas, con sus actividades.<br><a href="https://restrepo.github.io/fundamentacion_en_fisica/">restrepo.github.io/fundamentacion_en_fisica</a></p></div>
+    <div class="qr"><svg viewBox="0 0 37 37" role="img" aria-label="Código QR de https://restrepo.github.io/aprendizaje-activo-con-ia/" shape-rendering="crispEdges"><path d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM34 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM17 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM23 6h1v1h-1zM25 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM34 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM18 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM24 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM12 11h1v1h-1zM15 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM34 11h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM33 12h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM27 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM2 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM24 14h1v1h-1zM27 14h1v1h-1zM29 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM33 14h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM33 15h1v1h-1zM34 15h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM31 16h1v1h-1zM32 16h1v1h-1zM33 16h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM31 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM34 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM10 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM34 19h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM33 20h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM34 21h1v1h-1zM2 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM29 22h1v1h-1zM30 22h1v1h-1zM31 22h1v1h-1zM33 22h1v1h-1zM34 22h1v1h-1zM2 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM25 23h1v1h-1zM28 23h1v1h-1zM34 23h1v1h-1zM2 24h1v1h-1zM8 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM29 24h1v1h-1zM30 24h1v1h-1zM33 24h1v1h-1zM2 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM33 25h1v1h-1zM2 26h1v1h-1zM5 26h1v1h-1zM8 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM33 26h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM30 27h1v1h-1zM32 27h1v1h-1zM34 27h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM32 28h1v1h-1zM33 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM18 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM33 29h1v1h-1zM2 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM24 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM33 30h1v1h-1zM2 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM17 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM30 31h1v1h-1zM32 31h1v1h-1zM33 31h1v1h-1zM34 31h1v1h-1zM2 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM11 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM17 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM26 32h1v1h-1zM28 32h1v1h-1zM29 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1zM2 33h1v1h-1zM8 33h1v1h-1zM11 33h1v1h-1zM16 33h1v1h-1zM17 33h1v1h-1zM21 33h1v1h-1zM22 33h1v1h-1zM23 33h1v1h-1zM25 33h1v1h-1zM30 33h1v1h-1zM31 33h1v1h-1zM32 33h1v1h-1zM2 34h1v1h-1zM3 34h1v1h-1zM4 34h1v1h-1zM5 34h1v1h-1zM6 34h1v1h-1zM7 34h1v1h-1zM8 34h1v1h-1zM10 34h1v1h-1zM11 34h1v1h-1zM13 34h1v1h-1zM14 34h1v1h-1zM15 34h1v1h-1zM17 34h1v1h-1zM19 34h1v1h-1zM21 34h1v1h-1zM24 34h1v1h-1zM25 34h1v1h-1zM26 34h1v1h-1zM27 34h1v1h-1zM28 34h1v1h-1zM29 34h1v1h-1zM33 34h1v1h-1z" fill="#000"/></svg><p><b>Esta presentación</b>Con las notas del expositor (enlace con «?profesor», tecla N).<br><a href="https://restrepo.github.io/aprendizaje-activo-con-ia/">restrepo.github.io/aprendizaje-activo-con-ia</a></p></div>
+  </div>
+  <div class="g3" style="margin-top:30px">
+    <div class="caja"><p><strong>Lecciones y skills:</strong> <a href="https://github.com/restrepo/fundamentacion_en_fisica">restrepo/fundamentacion_en_fisica</a></p></div>
+    <div class="caja c1"><p><strong>Exámenes y calificador:</strong> <a href="https://github.com/restrepo/calificador-examenes">restrepo/calificador-examenes</a></p></div>
+    <div class="caja c2"><p><strong>Plantilla de exámenes:</strong> <a href="https://github.com/restrepo/exam_template">restrepo/exam_template</a></p></div>
+  </div>
+</section>
+
+</div>
+<script>
+/* ═══ UTILIDADES ═══════════════════════════════════════════════════════ */
+const NS = 'http://www.w3.org/2000/svg';
+const num = (x, d) => { const s = Math.abs(x).toFixed(d).replace('.', ','); return (x < 0 && Number(s.replace(',', '.')) !== 0 ? '−' : '') + s; };
+function nodo(tag, at, padre) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in at) { if (k === 'txt') e.textContent = at[k]; else e.setAttribute(k, at[k]); }
+  if (padre) padre.appendChild(e);
+  return e;
+}
+
+/* ═══ VENTANAS EMERGENTES ══════════════════════════════════════════════ */
+(function () {
+  let pop = null;
+  const cerrar = () => { if (pop) { pop.remove(); pop = null; } };
+  document.addEventListener('click', ev => {
+    const chip = ev.target instanceof Element ? ev.target.closest('.prop') : null;
+    if (!chip) { if (pop && !(ev.target instanceof Element && ev.target.closest('.popover'))) cerrar(); return; }
+    ev.stopPropagation();
+    cerrar();
+    const src = document.getElementById(chip.dataset.pop);
+    const dp = chip.closest('section');
+    if (!src || !dp) return;
+    pop = document.createElement('div');
+    pop.className = 'popover';
+    pop.innerHTML = '<button type="button" class="cerrar" aria-label="Cerrar">×</button>' + src.innerHTML;
+    pop.querySelector('.cerrar').addEventListener('click', cerrar);
+    dp.appendChild(pop);
+    const R = dp.getBoundingClientRect(), c = chip.getBoundingClientRect(), s = R.width / dp.offsetWidth;
+    let x = (c.left - R.left) / s, y = (c.bottom - R.top) / s + 14;
+    x = Math.min(x, dp.offsetWidth - pop.offsetWidth - 40);
+    if (y + pop.offsetHeight > dp.offsetHeight - 40) y = (c.top - R.top) / s - pop.offsetHeight - 14;
+    pop.style.left = Math.max(40, x) + 'px';
+    pop.style.top = Math.max(40, y) + 'px';
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); });
+  document.addEventListener('slidechange', cerrar);
+})();
+
+/* ═══ PREGUNTA EN VIVO ═════════════════════════════════════════════════ */
+(function () {
+  const it = document.getElementById('vivo');
+  if (!it) return;
+  const fb = document.getElementById('vivo-fb');
+  const txt = {
+    a: 'No: la diferencia es grande y aparece en todas las disciplinas estudiadas.',
+    b: '✓ Correcto: 33,8 % de pérdida con clase magistral frente a 21,8 % con clase activa (Freeman et al., 2014).',
+    c: 'Menos que eso: la razón es de 1,5 (33,8 % frente a 21,8 %).',
+    d: 'Mucho menos: la razón es de 1,5 (33,8 % frente a 21,8 %).'
+  };
+  it.querySelectorAll('.pr-opc').forEach(b => b.addEventListener('click', () => {
+    const ok = b.dataset.o === 'b';
+    it.querySelectorAll('.pr-opc').forEach(o => o.classList.remove('ok', 'mal'));
+    b.classList.add(ok ? 'ok' : 'mal');
+    fb.className = 'pr-fb ' + (ok ? 'ok' : 'mal');
+    fb.textContent = txt[b.dataset.o];
+  }));
+})();
+
+/* ═══ CÍRCULO UNITARIO ═════════════════════════════════════════════════ */
+(function () {
+  const host = document.getElementById('tr-fig');
+  if (!host) return;
+  const r = document.getElementById('tr-t');
+  const W = 900, H = 640, cx = 330, cy = 320, R = 250;
+  function pinta() {
+    const g = +r.value, t = g * Math.PI / 180, c = Math.cos(t), s = Math.sin(t);
+    const px = cx + R * c, py = cy - R * s;
+    host.innerHTML = '';
+    const svg = nodo('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'fig', role: 'img', 'aria-label': 'Círculo unitario con el seno y el coseno del ángulo' }, host);
+    nodo('line', { x1: cx - R - 40, y1: cy, x2: cx + R + 40, y2: cy, style: 'stroke:var(--rejilla);stroke-width:3' }, svg);
+    nodo('line', { x1: cx, y1: cy - R - 40, x2: cx, y2: cy + R + 40, style: 'stroke:var(--rejilla);stroke-width:3' }, svg);
+    nodo('circle', { cx: cx, cy: cy, r: R, style: 'fill:none;stroke:var(--linea);stroke-width:4' }, svg);
+    const big = g > 180 ? 1 : 0;
+    if (g > 0) nodo('path', { d: 'M' + (cx + 60) + ' ' + cy + ' A60 60 0 ' + big + ' 0 ' + (cx + 60 * c) + ' ' + (cy - 60 * s), style: 'fill:none;stroke:var(--tinta2);stroke-width:3' }, svg);
+    nodo('line', { x1: cx, y1: cy, x2: px, y2: py, style: 'stroke:var(--tinta);stroke-width:4' }, svg);
+    nodo('line', { x1: cx, y1: cy, x2: px, y2: cy, style: 'stroke:var(--caso1);stroke-width:9;stroke-linecap:round' }, svg);
+    nodo('line', { x1: px, y1: cy, x2: px, y2: py, style: 'stroke:var(--caso2);stroke-width:9;stroke-linecap:round' }, svg);
+    nodo('circle', { cx: px, cy: py, r: 13, style: 'fill:var(--res)' }, svg);
+    const f = 'font-family:"STIX Two Text",Georgia,serif;font-size:40px;font-style:italic;';
+    nodo('text', { x: cx + 72, y: cy - 16, txt: 'θ', style: f + 'fill:var(--tinta2)' }, svg);
+    nodo('text', { x: (cx + px) / 2, y: cy + (s >= 0 ? 48 : -20), 'text-anchor': 'middle', txt: 'cos θ', style: f + 'fill:var(--caso1)' }, svg);
+    nodo('text', { x: px + (c >= 0 ? 18 : -18), y: (cy + py) / 2 + 12, 'text-anchor': c >= 0 ? 'start' : 'end', txt: 'sen θ', style: f + 'fill:var(--caso2)' }, svg);
+    nodo('text', { x: 640, y: 210, txt: 'cos θ = ' + num(c, 3), style: 'font-family:Archivo,system-ui,sans-serif;font-size:36px;font-weight:700;fill:var(--caso1)' }, svg);
+    nodo('text', { x: 640, y: 270, txt: 'sen θ = ' + num(s, 3), style: 'font-family:Archivo,system-ui,sans-serif;font-size:36px;font-weight:700;fill:var(--caso2)' }, svg);
+    nodo('text', { x: 640, y: 350, txt: 'cos² θ + sen² θ', style: 'font-family:Archivo,system-ui,sans-serif;font-size:32px;fill:var(--tinta2)' }, svg);
+    nodo('text', { x: 640, y: 400, txt: '= ' + num(c * c + s * s, 3), style: 'font-family:Archivo,system-ui,sans-serif;font-size:36px;font-weight:700;fill:var(--res)' }, svg);
+    document.getElementById('tr-tv').textContent = g + '°';
+    document.getElementById('tr-lect').textContent = 'θ = ' + g + '°';
+  }
+  r.addEventListener('input', pinta);
+  pinta();
+})();
+</script>
+</body></html>
