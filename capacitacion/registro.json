@@ -17,30 +17,30 @@
       "titulo": "Rutina de unidades SI y potencias de diez",
       "nivel": "especifica",
       "ficha": "fichas/E01-unidades-y-potencias-de-diez.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "en-implementacion",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3)."
     },
     {
       "id": "E02",
       "titulo": "Justificación escrita: principio, condición y conclusión",
       "nivel": "especifica",
       "ficha": "fichas/E02-justificacion-escrita.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "en-implementacion",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3)."
     },
     {
       "id": "E03",
@@ -182,15 +182,15 @@
       "titulo": "Corrección de exámenes y diagnóstico de errores",
       "nivel": "general",
       "ficha": "fichas/G06-correccion-de-examenes-y-diagnostico-de-errores.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "en-implementacion",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3)."
     },
     {
       "id": "G07",
