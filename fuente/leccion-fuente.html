@@ -401,6 +401,25 @@ blockquote.cita cite{display:block;margin-top:14px;font:400 26px/1.3 var(--font-
   </div>
 </section>
 
+<section class="diapositiva" data-seccion="Evaluación" id="dp-corrige" data-label="Un estudiante corrige su tercer parcial con la IA"
+  data-speaker-notes="Tiempo: unos 60 s. Una conversación real del tercer parcial, compartida por el estudiante; aquí va sin su nombre y sin notas. La IA primero transcribió el examen y lo evaluó con la rúbrica; después el estudiante pidió corregir solo lo que hizo mal, en orden. En ningún momento la IA le dio la respuesta: en cada error le hizo una pregunta y él encontró la causa. Unidades: la IA le preguntó si esperaba miles de julios para una esfera de 2 g; él convirtió los microcoulombs y rehízo a), b) y d) con sus mismas fórmulas. Cerrar el problema: con 1591,55 vueltas, la IA le pidió comparar el campo con 1591 y con 1592; él descartó 1591 porque el campo no alcanza 0,02 T. Aritmética: la IA le pidió repetir 3/4,6; él descubrió que al copiar el resultado de la calculadora se saltó un 5 (6,522 se volvió 6,22) y llegó a 656 nm. El problema 4 estaba en blanco: con preguntas guiadas planteó las dos fuerzas sobre q3, las igualó, cancelaron k y q3 y obtuvo x = 4,0 cm; luego explicó por qué no depende del signo de q3. También corrigió a la IA dos veces, cuando leyó mal su letra (un 10^14 que leyó como 10^+4), y la IA lo reconoció. Cada estimación de puntaje que dio la IA aclaró que la nota la decide el profesor. Es lo que buscan las fichas de unidades, justificación y corrección del examen: el estudiante hace el trabajo y la IA solo pregunta.">
+  <p class="ceja">Evaluación · Un caso real</p>
+  <h2 class="titulo">La IA no corrige por él: le pregunta hasta que él encuentra el error</h2>
+  <table class="tabla">
+    <thead><tr><th>Error en el examen</th><th>Lo que preguntó la IA</th><th>Lo que hizo el estudiante</th></tr></thead>
+    <tbody>
+      <tr><td>\(U_A=2000\,\mathrm{J}\) para una esfera de \(2\,\mathrm{g}\)</td><td>¿Esperas miles de julios o algo mucho más pequeño?</td><td>Pasó \(\mu\mathrm{C}\) a \(\mathrm{C}\) y obtuvo \(2{,}0\times10^{-3}\,\mathrm{J}\)</td></tr>
+      <tr class="frag"><td>\(N=1591{,}55\) vueltas</td><td>Compara el campo con \(1591\) y con \(1592\)</td><td>Descartó \(1591\): el campo no alcanza \(0{,}02\,\mathrm{T}\)</td></tr>
+      <tr class="frag"><td>\(\lambda=622\,\mathrm{nm}\)</td><td>¿\(3/4{,}6\) te da \(6{,}22\)?</td><td>Vio que al copiar se saltó un 5 y llegó a \(656\,\mathrm{nm}\)</td></tr>
+      <tr class="frag"><td>Problema 4 en blanco</td><td>¿Hacia dónde empuja cada carga a \(q_3\)?</td><td>Planteó las dos fuerzas y obtuvo \(x=4{,}0\,\mathrm{cm}\)</td></tr>
+    </tbody>
+  </table>
+  <div class="g2" style="margin-top:18px">
+    <div class="caja c1 frag"><p>El estudiante también <strong>corrigió a la IA</strong> cuando leyó mal su letra, y la IA lo reconoció.</p></div>
+    <div class="caja frag"><p>Cada estimación de puntaje aclara que <strong>la nota la decide el profesor</strong>.</p></div>
+  </div>
+</section>
+
 <!-- ═════════════ MEJORA CONTINUA ═════════════ -->
 <section class="diapositiva" data-seccion="Mejora continua" id="dp-perdidas" data-label="Dónde se pierden los puntos"
   data-speaker-notes="Tiempo: unos 50 s. Fuente: capacitacion/evidencia-del-curso.md, con las calificaciones por apartado de los parciales 2 y 3, agregadas sin nombres con resumen_apartados.py. Mensaje: lo que se practica como «fórmula dada y sustitución» sale bien (95 % y 90 % en los apartados 1 a y 3 a del tercer parcial). Los puntos se pierden en cuatro lugares que se repiten en los dos parciales: unidades y potencias de diez (los 7 estudiantes tuvieron al menos un error de ese tipo), justificación escrita (21 % y 26 % en los apartados conceptuales; cerca de 40 % en el segundo parcial), el último paso (número, unidad, redondeo e interpretación) y los apartados de «¿qué pasa si…?» (5 %, 6 de 7 en blanco). Ninguno es una idea previa clásica de física: son destrezas de resolución y de examen. Advertir el límite: 7 exámenes por parcial, un solo grupo; son tendencias, no efectos medidos.">
