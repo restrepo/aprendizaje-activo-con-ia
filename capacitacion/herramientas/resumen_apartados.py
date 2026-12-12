@@ -10,8 +10,9 @@ tienen la forma
     <id-de-la-parte> <puntos> <lo que escribió> | <justificación>
 
 Escribe, para cada parte: puntos posibles, logro del grupo (%), número de ceros
-y número de estudiantes con puntaje completo; luego el logro por problema y la
-nota media. **No escribe nombres, identificaciones ni correos**: solo agregados.
+y número de estudiantes con puntaje completo; luego el logro por problema, la
+nota media y, si las notas terminan el comentario con el tipo de error entre
+corchetes («… | comentario [unidades]», ficha G06), cuántas veces aparece cada tipo. **No escribe nombres, identificaciones ni correos**: solo agregados.
 
 Uso:
     python3 -B resumen_apartados.py examen.json CARPETA_O_ARCHIVO [--markdown] [--escala 5]
@@ -25,6 +26,7 @@ import sys
 from pathlib import Path
 
 LINEA = re.compile(r"^\s*(\d+-[A-Za-z0-9]+)\s+(\d+(?:[.,]\d+)?)\s")
+TIPO = re.compile(r"\[([^\[\]]+)\]\s*$")
 
 
 def leer_notas(ruta: Path) -> list[str]:
@@ -51,12 +53,16 @@ def main() -> int:
     escala = args.escala or examen.get("escala_max", 5)
 
     estudiantes = []
+    tipos = {}
     for texto in leer_notas(Path(args.notas)):
         puntos = {}
         for linea in texto.splitlines():
             m = LINEA.match(linea.replace("\\-", "-"))
             if m and m.group(1) in maximos:
                 puntos[m.group(1)] = float(m.group(2).replace(",", "."))
+                t = TIPO.search(linea.replace("\\[", "[").replace("\\]", "]"))
+                if t:
+                    tipos[t.group(1).strip()] = tipos.get(t.group(1).strip(), 0) + 1
         if puntos:
             estudiantes.append(puntos)
     n = len(estudiantes)
@@ -94,6 +100,11 @@ def main() -> int:
         mx = sum(f[2] for f in ids)
         lg = sum(f[3] * f[2] for f in ids) / mx
         print(f"| P{prob} | {pct(lg)} |" if args.markdown else f"P{prob}     logro={lg:5.1f} %")
+    if tipos:
+        if args.markdown:
+            print("\n| Tipo de error | Apartados |\n|---|---|")
+        for k, v in sorted(tipos.items(), key=lambda kv: -kv[1]):
+            print(f"| {k} | {v} |" if args.markdown else f"tipo {k}: {v}")
     return 0
 
 

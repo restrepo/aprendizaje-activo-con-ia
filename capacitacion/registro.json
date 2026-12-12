@@ -17,30 +17,30 @@
       "titulo": "Rutina de unidades SI y potencias de diez",
       "nivel": "especifica",
       "ficha": "fichas/E01-unidades-y-potencias-de-diez.md",
-      "estado": "en-implementacion",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@b737d61: actividades ac-pasa-si (cap. 1) y ac-u-si (cap. 4), idea previa en ideas_previas.json, rutina en protocolos.md",
+        "examenes": "restrepo/calificador-examenes@452d88d: recuadro de indicaciones en plantilla/examen.tex (también restrepo/exam_template@bb4ac78), criterio de unidades en el calificador, examenes/banco-rutinas (si-*)"
       },
-      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3)."
+      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3). Implementada el 2026-12-12. Evaluar con el próximo parcial (resumen_apartados.py, con tipos de error)."
     },
     {
       "id": "E02",
       "titulo": "Justificación escrita: principio, condición y conclusión",
       "nivel": "especifica",
       "ficha": "fichas/E02-justificacion-escrita.md",
-      "estado": "en-implementacion",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@b737d61: justificacion con \"piezas\": true en nueva_actividad.py, avisos de auditar_leccion.py, actividad ac-fuerza-nula (cap. 4)",
+        "examenes": "restrepo/calificador-examenes@452d88d: recuadro de indicaciones, criterio de justificación en el calificador, examenes/banco-rutinas (just-*)"
       },
-      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3)."
+      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3). Implementada el 2026-12-12. Evaluar con el próximo parcial (resumen_apartados.py, con tipos de error)."
     },
     {
       "id": "E03",
@@ -182,15 +182,15 @@
       "titulo": "Corrección de exámenes y diagnóstico de errores",
       "nivel": "general",
       "ficha": "fichas/G06-correccion-de-examenes-y-diagnostico-de-errores.md",
-      "estado": "en-implementacion",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "no aplica (copia sincronizada del calificador: restrepo/fundamentacion_en_fisica@2205614)",
+        "examenes": "restrepo/calificador-examenes@452d88d: tipo de error por apartado, hoja de corrección en el modo estudiante, plantilla/hoja-correccion.tex; calificadores de los parciales 2 y 3 republicados el 2026-12-12"
       },
-      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3)."
+      "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3). Implementada el 2026-12-12. Evaluar con el próximo parcial (resumen_apartados.py, con tipos de error)."
     },
     {
       "id": "G07",

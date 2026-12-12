@@ -37,7 +37,7 @@ curso, siguiendo su ficha:
 ## Catálogo de fichas
 
 El estado vigente está en [`registro.json`](registro.json). La tabla resume el
-estado al crear el catálogo (diciembre de 2026).
+estado al 12 de diciembre de 2026.
 
 | Ficha | Nivel | Metodología | Ataca | Estado |
 |---|---|---|---|---|
@@ -46,12 +46,12 @@ estado al crear el catálogo (diciembre de 2026).
 | [G03](fichas/G03-ejemplos-resueltos-y-autoexplicacion.md) | General | Ejemplos resueltos con desvanecimiento y autoexplicación | Saber la fórmula sin saber llevarla al problema | propuesta |
 | [G04](fichas/G04-instruccion-entre-pares.md) | General | Instrucción entre pares | Ideas previas conceptuales | implementada |
 | [G05](fichas/G05-prediccion-antes-de-la-demostracion.md) | General | Predicción antes de la demostración | Ver sin pensar en los exploradores | implementada |
-| [G06](fichas/G06-correccion-de-examenes-y-diagnostico-de-errores.md) | General | Corrección de exámenes y diagnóstico de errores | Repetir el mismo error en el parcial siguiente | propuesta |
+| [G06](fichas/G06-correccion-de-examenes-y-diagnostico-de-errores.md) | General | Corrección de exámenes y diagnóstico de errores | Repetir el mismo error en el parcial siguiente | implementada |
 | [G07](fichas/G07-examen-en-dos-fases.md) | General | Examen en dos fases | Retroalimentación que llega tarde | propuesta |
 | [G08](fichas/G08-tutor-de-ia-con-salvaguardas.md) | General | Tutor de IA con salvaguardas | Usar la IA como muleta | propuesta |
 | [G09](fichas/G09-estructura-y-transparencia.md) | General | Estructura del curso y transparencia | «Siento que no aprendo», estudio pasivo | propuesta |
-| [E01](fichas/E01-unidades-y-potencias-de-diez.md) | Específica | Rutina de unidades SI y potencias de diez | μC, cm y exponentes mal convertidos | propuesta |
-| [E02](fichas/E02-justificacion-escrita.md) | Específica | Justificación escrita principio–condición–conclusión | Respuestas «sí/no» sin razón | propuesta |
+| [E01](fichas/E01-unidades-y-potencias-de-diez.md) | Específica | Rutina de unidades SI y potencias de diez | μC, cm y exponentes mal convertidos | implementada |
+| [E02](fichas/E02-justificacion-escrita.md) | Específica | Justificación escrita principio–condición–conclusión | Respuestas «sí/no» sin razón | implementada |
 | [E03](fichas/E03-cerrar-el-problema.md) | Específica | Cerrar el problema: número, unidad, redondeo e interpretación | Cálculos que no llegan al resultado final | propuesta |
 | [E04](fichas/E04-de-la-formula-a-la-situacion.md) | Específica | De la fórmula general a la situación concreta | Fórmulas genéricas sin sentidos ni subíndices | propuesta |
 | [E05](fichas/E05-tiempo-y-entrega-completa.md) | Específica | Gestión del tiempo y entrega completa del examen | Últimos apartados en blanco y páginas sin subir | propuesta |
