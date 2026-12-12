@@ -9,7 +9,7 @@ semestre, por ejemplo álgebra y trigonometría.
 · Con notas del expositor: <https://restrepo.github.io/aprendizaje-activo-con-ia/?profesor>
 (tecla **N**; «↗ Ventana aparte» las abre en otra pantalla).
 
-## Contenido (17 diapositivas)
+## Contenido (20 diapositivas)
 
 | Sección | Diapositivas |
 |---|---|
@@ -18,6 +18,7 @@ semestre, por ejemplo álgebra y trigonometría.
 | Aprendizaje activo | La evidencia, con una pregunta para el público; votar, discutir, volver a votar; tres tipos de actividad con formularios de Google; la experiencia de los estudiantes |
 | Calidad | Fórmulas en LaTeX, ventanas de símbolos y siglas, control de calidad automático |
 | Evaluación | Banco de problemas en xsim; las fotos del examen llegan por un formulario de Google y Claude las lee desde Drive; el calificador con modo profesor y modo estudiante; ¿califica como el profesor?; autoevaluación con Claude, Gemini o ChatGPT |
+| Mejora continua | Dónde se pierden los puntos en los exámenes; de cada error, una ficha de capacitación que se aprueba y se mide; las tres primeras fichas, ya en el curso |
 | Propuesta | Álgebra y trigonometría, con un explorador del círculo unitario; un kit para replicarlo; enlaces y códigos QR |
 
 Las capturas son de las lecciones y el calificador reales. No contienen datos de estudiantes.
