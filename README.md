@@ -22,6 +22,15 @@ semestre, por ejemplo álgebra y trigonometría.
 
 Las capturas son de las lecciones y el calificador reales. No contienen datos de estudiantes.
 
+## Capacitación en metodologías activas
+
+La carpeta [`capacitacion/`](capacitacion/README.md) tiene el material de
+formación para profesores: fundamentos de la investigación educativa, la
+evidencia de los parciales del curso (agregada, sin datos personales), un
+catálogo de 15 metodologías generales y específicas con su implementación en
+los repositorios de lecciones y de exámenes, el registro de aprobación y una
+ruta de cuatro sesiones de taller.
+
 ## Estructura
 
 | Ruta | Qué es |
@@ -30,6 +39,8 @@ Las capturas son de las lecciones y el calificador reales. No contienen datos de
 | `fuente/img/` | Capturas en WebP. Se incrustan al construir. |
 | `_ds/fundamentacion/` | Sistema de diseño del curso. |
 | `index.html` | **Generado**: un solo archivo autocontenido, que funciona sin internet. |
+| `capacitacion/` | Capacitación en metodologías activas: fichas, registro de aprobación, evidencia del curso y herramientas. |
+| `CLAUDE.md` | Reglas para trabajar con Claude: solo se implementan las metodologías aprobadas en el registro. |
 
 ## Regenerar
 
