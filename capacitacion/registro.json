@@ -1,0 +1,241 @@
+{
+  "descripcion": "Estado de cada metodología del catálogo. Solo las fichas en estado 'aprobada', 'en-implementacion' o 'implementada' se aplican en los repositorios del curso. Ver ciclo-de-aprobacion.md.",
+  "estados_validos": [
+    "propuesta",
+    "aprobada",
+    "en-implementacion",
+    "implementada",
+    "descartada"
+  ],
+  "repositorios": {
+    "lecciones": "restrepo/fundamentacion_en_fisica",
+    "examenes": "restrepo/calificador-examenes"
+  },
+  "fichas": [
+    {
+      "id": "E01",
+      "titulo": "Rutina de unidades SI y potencias de diez",
+      "nivel": "especifica",
+      "ficha": "fichas/E01-unidades-y-potencias-de-diez.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "E02",
+      "titulo": "Justificación escrita: principio, condición y conclusión",
+      "nivel": "especifica",
+      "ficha": "fichas/E02-justificacion-escrita.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "E03",
+      "titulo": "Cerrar el problema: número, unidad, redondeo e interpretación",
+      "nivel": "especifica",
+      "ficha": "fichas/E03-cerrar-el-problema.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "E04",
+      "titulo": "De la fórmula general a la situación concreta",
+      "nivel": "especifica",
+      "ficha": "fichas/E04-de-la-formula-a-la-situacion.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "E05",
+      "titulo": "Gestión del tiempo y entrega completa del examen",
+      "nivel": "especifica",
+      "ficha": "fichas/E05-tiempo-y-entrega-completa.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "E06",
+      "titulo": "Razonamiento de escala: «¿qué pasa si…?»",
+      "nivel": "especifica",
+      "ficha": "fichas/E06-razonamiento-de-escala.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "G01",
+      "titulo": "Práctica de recuperación (quices cortos de bajo riesgo)",
+      "nivel": "general",
+      "ficha": "fichas/G01-practica-de-recuperacion.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "G02",
+      "titulo": "Práctica espaciada e intercalada",
+      "nivel": "general",
+      "ficha": "fichas/G02-practica-espaciada-e-intercalada.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "G03",
+      "titulo": "Ejemplos resueltos con desvanecimiento y autoexplicación",
+      "nivel": "general",
+      "ficha": "fichas/G03-ejemplos-resueltos-y-autoexplicacion.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "G04",
+      "titulo": "Instrucción entre pares",
+      "nivel": "general",
+      "ficha": "fichas/G04-instruccion-entre-pares.md",
+      "estado": "implementada",
+      "aprobada_por": "previa al registro",
+      "fecha_aprobacion": null,
+      "alcance": "general",
+      "implementacion": {
+        "lecciones": "claude-kit/skills/leccion-a-deck y claude-kit/skills/metodologias-activas",
+        "examenes": "no aplica"
+      },
+      "notas": "Implementada antes de crear este registro, en las convenciones de leccion-a-deck y metodologias-activas."
+    },
+    {
+      "id": "G05",
+      "titulo": "Predicción antes de la demostración",
+      "nivel": "general",
+      "ficha": "fichas/G05-prediccion-antes-de-la-demostracion.md",
+      "estado": "implementada",
+      "aprobada_por": "previa al registro",
+      "fecha_aprobacion": null,
+      "alcance": "general",
+      "implementacion": {
+        "lecciones": "claude-kit/skills/leccion-a-deck y claude-kit/skills/metodologias-activas",
+        "examenes": "no aplica"
+      },
+      "notas": "Implementada antes de crear este registro, en las convenciones de leccion-a-deck y metodologias-activas."
+    },
+    {
+      "id": "G06",
+      "titulo": "Corrección de exámenes y diagnóstico de errores",
+      "nivel": "general",
+      "ficha": "fichas/G06-correccion-de-examenes-y-diagnostico-de-errores.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "G07",
+      "titulo": "Examen en dos fases",
+      "nivel": "general",
+      "ficha": "fichas/G07-examen-en-dos-fases.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "G08",
+      "titulo": "Tutor de IA con salvaguardas",
+      "nivel": "general",
+      "ficha": "fichas/G08-tutor-de-ia-con-salvaguardas.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    },
+    {
+      "id": "G09",
+      "titulo": "Estructura del curso y transparencia",
+      "nivel": "general",
+      "ficha": "fichas/G09-estructura-y-transparencia.md",
+      "estado": "propuesta",
+      "aprobada_por": null,
+      "fecha_aprobacion": null,
+      "alcance": null,
+      "implementacion": {
+        "lecciones": null,
+        "examenes": null
+      },
+      "notas": ""
+    }
+  ]
+}
