@@ -60,6 +60,18 @@ explique la hoja de corrección y los tipos de error.
   cuente los tipos.
 - Plantilla de hoja de corrección en LaTeX en `plantilla/` (una tabla con
   `booktabs`).
+- Corrección conversada: las instrucciones del modo estudiante no cierran con
+  una oferta genérica de ayuda. El asistente invita a resolver juntos el examen,
+  en orden, con una pregunta concreta sobre el primer error; revisa cada
+  corrección del estudiante sin resolverla por él y la da por buena si la
+  solución queda completa y sin errores (unidades en el resultado final, datos
+  en el SI, aritmética, signos), sin exigir una redacción exacta. Al final
+  muestra el puntaje orientativo antes y después. El modelo es la autoevaluación
+  real de un estudiante del Parcial 3, que corrigió los cuatro problemas en una
+  sola conversación.
+- Páginas adicionales: el modo profesor acepta, además de las páginas impresas,
+  las hojas adicionales y los respaldos donde el estudiante continuó una
+  respuesta, para que lo que escribió fuera de la página no se califique con 0.
 
 ## Cómo saber si funcionó
 

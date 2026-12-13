@@ -187,8 +187,8 @@
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": "no aplica (copia sincronizada del calificador: restrepo/fundamentacion_en_fisica@2205614)",
-        "examenes": "restrepo/calificador-examenes@452d88d: tipo de error por apartado, hoja de corrección en el modo estudiante, plantilla/hoja-correccion.tex; calificadores de los parciales 2 y 3 republicados el 2026-12-12"
+        "lecciones": "no aplica (copia sincronizada del calificador: restrepo/fundamentacion_en_fisica@72d58f6)",
+        "examenes": "restrepo/calificador-examenes@452d88d: tipo de error por apartado, hoja de corrección en el modo estudiante, plantilla/hoja-correccion.tex. restrepo/calificador-examenes@53ace39: el modo estudiante cierra invitando a corregir juntos el examen desde el primer error, con flexibilidad en la redacción (modelo: autoevaluación real del Parcial 3). restrepo/calificador-examenes@6c7f6a0: páginas adicionales (respaldos) en el modo profesor. Calificadores de los parciales 2 y 3 republicados el 2026-12-12"
       },
       "notas": "Aprobada el 2026-12-12 junto con E01, E02 y G06 (las tres de mayor pérdida de puntos en los parciales 2 y 3). Implementada el 2026-12-12. Evaluar con el próximo parcial (resumen_apartados.py, con tipos de error)."
     },
