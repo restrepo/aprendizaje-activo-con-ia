@@ -85,6 +85,8 @@ Para ejecutar este proyecto en local, crea un archivo `.env` con los siguientes 
 ```env
 API_KEY=tu_clave_secreta
 PORT=3000
+```
+</details>
 
 
 Diseño de material de estudio · W. Alexander Flórez
