@@ -47,105 +47,105 @@
       "titulo": "Cerrar el problema: número, unidad, redondeo e interpretación",
       "nivel": "especifica",
       "ficha": "fichas/E03-cerrar-el-problema.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "E04",
       "titulo": "De la fórmula general a la situación concreta",
       "nivel": "especifica",
       "ficha": "fichas/E04-de-la-formula-a-la-situacion.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "E05",
       "titulo": "Gestión del tiempo y entrega completa del examen",
       "nivel": "especifica",
       "ficha": "fichas/E05-tiempo-y-entrega-completa.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "E06",
       "titulo": "Razonamiento de escala: «¿qué pasa si…?»",
       "nivel": "especifica",
       "ficha": "fichas/E06-razonamiento-de-escala.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "G01",
       "titulo": "Práctica de recuperación (quices cortos de bajo riesgo)",
       "nivel": "general",
       "ficha": "fichas/G01-practica-de-recuperacion.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "G02",
       "titulo": "Práctica espaciada e intercalada",
       "nivel": "general",
       "ficha": "fichas/G02-practica-espaciada-e-intercalada.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "G03",
       "titulo": "Ejemplos resueltos con desvanecimiento y autoexplicación",
       "nivel": "general",
       "ficha": "fichas/G03-ejemplos-resueltos-y-autoexplicacion.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "G04",
@@ -197,45 +197,45 @@
       "titulo": "Examen en dos fases",
       "nivel": "general",
       "ficha": "fichas/G07-examen-en-dos-fases.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "G08",
       "titulo": "Tutor de IA con salvaguardas",
       "nivel": "general",
       "ficha": "fichas/G08-tutor-de-ia-con-salvaguardas.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     },
     {
       "id": "G09",
       "titulo": "Estructura del curso y transparencia",
       "nivel": "general",
       "ficha": "fichas/G09-estructura-y-transparencia.md",
-      "estado": "propuesta",
-      "aprobada_por": null,
-      "fecha_aprobacion": null,
-      "alcance": null,
+      "estado": "aprobada",
+      "aprobada_por": "Diego Restrepo",
+      "fecha_aprobacion": "2026-12-12",
+      "alcance": "general",
       "implementacion": {
         "lecciones": null,
         "examenes": null
       },
-      "notas": ""
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
     }
   ]
 }
