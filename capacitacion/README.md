@@ -76,4 +76,15 @@ Para crear fichas específicas de otro curso, repita el ciclo: califique con
 rúbrica por apartados, corra `resumen_apartados.py`, identifique los apartados
 con logro bajo y escriba una ficha con la [plantilla](fichas/PLANTILLA.md).
 
+<details>
+<summary><b>📌 Haz clic aquí para ver las variables de entorno requeridas</b></summary>
+<br>
+
+Para ejecutar este proyecto en local, crea un archivo `.env` con los siguientes valores:
+
+```env
+API_KEY=tu_clave_secreta
+PORT=3000
+
+
 Diseño de material de estudio · W. Alexander Flórez
