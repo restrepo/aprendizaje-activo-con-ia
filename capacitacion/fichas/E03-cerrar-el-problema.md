@@ -21,8 +21,8 @@ pasar al siguiente apartado:
 ## Evidencia de la literatura
 
 El paso de evaluar la respuesta es parte de la estrategia explícita de
-resolución de problemas en grupos cooperativos (Heller y Hollabaugh, 1992;
-Heller, Keith y Anderson, 1992). No hay en este catálogo un estudio específico
+resolución de problemas en grupos cooperativos ([Heller y Hollabaugh, 1992](https://doi.org/10.1119/1.17118);
+[Heller, Keith y Anderson, 1992](https://doi.org/10.1119/1.17117)). No hay en este catálogo un estudio específico
 de la lista de cierre.
 
 ## Evidencia del curso

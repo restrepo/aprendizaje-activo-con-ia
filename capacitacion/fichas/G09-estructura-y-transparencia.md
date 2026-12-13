@@ -15,14 +15,14 @@ frecuente) y mostrarle al grupo su propio avance.
 ## Evidencia de la literatura
 
 - En la clase activa, los estudiantes aprenden más y sienten que aprenden
-  menos (Deslauriers et al., 2019); explicarlo reduce la resistencia.
-- Más estructura en el curso mejora el rendimiento y reduce brechas (Freeman,
-  Haak y Wenderoth, 2011; Haak et al., 2011; Eddy y Hogan, 2014).
+  menos ([Deslauriers et al., 2019](https://doi.org/10.1073/pnas.1821936116)); explicarlo reduce la resistencia.
+- Más estructura en el curso mejora el rendimiento y reduce brechas ([Freeman,
+  Haak y Wenderoth, 2011](https://doi.org/10.1187/cbe.10-08-0105); [Haak et al., 2011](https://doi.org/10.1126/science.1204820); [Eddy y Hogan, 2014](https://doi.org/10.1187/cbe.14-03-0050)).
 - Las técnicas de estudio más usadas por los estudiantes son de baja utilidad;
-  las de alta utilidad son la práctica con pruebas y la distribuida (Dunlosky
-  et al., 2013).
+  las de alta utilidad son la práctica con pruebas y la distribuida ([Dunlosky
+  et al., 2013](https://doi.org/10.1177/1529100612453266)).
 - Una intervención breve sobre pertenencia social mejoró resultados académicos
-  de estudiantes de grupos minoritarios (Walton y Cohen, 2011); en el contexto
+  de estudiantes de grupos minoritarios ([Walton y Cohen, 2011](https://doi.org/10.1126/science.1198364)); en el contexto
   del curso se traduce en normalizar la dificultad del primer semestre.
 
 ## Evidencia del curso

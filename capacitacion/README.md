@@ -41,21 +41,21 @@ estado al 12 de diciembre de 2026.
 
 | Ficha | Nivel | Metodología | Ataca | Estado |
 |---|---|---|---|---|
-| [G01](fichas/G01-practica-de-recuperacion.md) | General | Práctica de recuperación (quices cortos de bajo riesgo) | Olvido entre la clase y el parcial | propuesta |
-| [G02](fichas/G02-practica-espaciada-e-intercalada.md) | General | Práctica espaciada e intercalada | Elegir el método solo por el tema del capítulo | propuesta |
-| [G03](fichas/G03-ejemplos-resueltos-y-autoexplicacion.md) | General | Ejemplos resueltos con desvanecimiento y autoexplicación | Saber la fórmula sin saber llevarla al problema | propuesta |
+| [G01](fichas/G01-practica-de-recuperacion.md) | General | Práctica de recuperación (quices cortos de bajo riesgo) | Olvido entre la clase y el parcial | aprobada |
+| [G02](fichas/G02-practica-espaciada-e-intercalada.md) | General | Práctica espaciada e intercalada | Elegir el método solo por el tema del capítulo | aprobada |
+| [G03](fichas/G03-ejemplos-resueltos-y-autoexplicacion.md) | General | Ejemplos resueltos con desvanecimiento y autoexplicación | Saber la fórmula sin saber llevarla al problema | aprobada |
 | [G04](fichas/G04-instruccion-entre-pares.md) | General | Instrucción entre pares | Ideas previas conceptuales | implementada |
 | [G05](fichas/G05-prediccion-antes-de-la-demostracion.md) | General | Predicción antes de la demostración | Ver sin pensar en los exploradores | implementada |
 | [G06](fichas/G06-correccion-de-examenes-y-diagnostico-de-errores.md) | General | Corrección de exámenes y diagnóstico de errores | Repetir el mismo error en el parcial siguiente | implementada |
-| [G07](fichas/G07-examen-en-dos-fases.md) | General | Examen en dos fases | Retroalimentación que llega tarde | propuesta |
-| [G08](fichas/G08-tutor-de-ia-con-salvaguardas.md) | General | Tutor de IA con salvaguardas | Usar la IA como muleta | propuesta |
-| [G09](fichas/G09-estructura-y-transparencia.md) | General | Estructura del curso y transparencia | «Siento que no aprendo», estudio pasivo | propuesta |
+| [G07](fichas/G07-examen-en-dos-fases.md) | General | Examen en dos fases | Retroalimentación que llega tarde | aprobada |
+| [G08](fichas/G08-tutor-de-ia-con-salvaguardas.md) | General | Tutor de IA con salvaguardas | Usar la IA como muleta | aprobada |
+| [G09](fichas/G09-estructura-y-transparencia.md) | General | Estructura del curso y transparencia | «Siento que no aprendo», estudio pasivo | aprobada |
 | [E01](fichas/E01-unidades-y-potencias-de-diez.md) | Específica | Rutina de unidades SI y potencias de diez | μC, cm y exponentes mal convertidos | implementada |
 | [E02](fichas/E02-justificacion-escrita.md) | Específica | Justificación escrita principio–condición–conclusión | Respuestas «sí/no» sin razón | implementada |
-| [E03](fichas/E03-cerrar-el-problema.md) | Específica | Cerrar el problema: número, unidad, redondeo e interpretación | Cálculos que no llegan al resultado final | propuesta |
-| [E04](fichas/E04-de-la-formula-a-la-situacion.md) | Específica | De la fórmula general a la situación concreta | Fórmulas genéricas sin sentidos ni subíndices | propuesta |
-| [E05](fichas/E05-tiempo-y-entrega-completa.md) | Específica | Gestión del tiempo y entrega completa del examen | Últimos apartados en blanco y páginas sin subir | propuesta |
-| [E06](fichas/E06-razonamiento-de-escala.md) | Específica | Razonamiento de escala: «¿qué pasa si…?» | Apartados de variación de parámetros | propuesta |
+| [E03](fichas/E03-cerrar-el-problema.md) | Específica | Cerrar el problema: número, unidad, redondeo e interpretación | Cálculos que no llegan al resultado final | aprobada |
+| [E04](fichas/E04-de-la-formula-a-la-situacion.md) | Específica | De la fórmula general a la situación concreta | Fórmulas genéricas sin sentidos ni subíndices | aprobada |
+| [E05](fichas/E05-tiempo-y-entrega-completa.md) | Específica | Gestión del tiempo y entrega completa del examen | Últimos apartados en blanco y páginas sin subir | aprobada |
+| [E06](fichas/E06-razonamiento-de-escala.md) | Específica | Razonamiento de escala: «¿qué pasa si…?» | Apartados de variación de parámetros | aprobada |
 
 ## Herramientas
 
@@ -64,10 +64,15 @@ estado al 12 de diciembre de 2026.
 | [`herramientas/resumen_apartados.py`](herramientas/resumen_apartados.py) | Lee las notas de calificación (`notas_eN.txt` del calificador) y el `examen.json`, y da el porcentaje de logro y el número de ceros por apartado, **sin nombres**. Es la forma de convertir cada parcial en evidencia para este catálogo. |
 | [`herramientas/verificar_registro.py`](herramientas/verificar_registro.py) | Revisa que el registro y las fichas sean coherentes: estados válidos, secciones obligatorias, aprobación con fecha y responsable. |
 
+<details>
+<summary><b>📌 Cómo correr las herramientas</b></summary>
+<br>
+
 ```bash
 python3 -B capacitacion/herramientas/verificar_registro.py
 python3 -B capacitacion/herramientas/resumen_apartados.py ../calificador-examenes/examenes/parcial-3-2025-2/examen.json /ruta/privada/notas/
 ```
+</details>
 
 ## Para otros cursos
 

@@ -19,12 +19,12 @@ Toda respuesta conceptual se escribe con tres piezas:
 
 ## Evidencia de la literatura
 
-- Escribir argumentos favorece el cambio conceptual en física (Kalman, Rohar y
-  Wells, 2004).
-- La autoexplicación mejora el aprendizaje de los ejemplos (Chi et al., 1989;
-  Bisra et al., 2018).
-- La retroalimentación sobre el proceso es la de mayor efecto (Wisniewski,
-  Zierer y Hattie, 2020): la rúbrica debe decir qué pieza falta.
+- Escribir argumentos favorece el cambio conceptual en física ([Kalman, Rohar y
+  Wells, 2004](https://doi.org/10.1119/1.1645285)).
+- La autoexplicación mejora el aprendizaje de los ejemplos ([Chi et al., 1989](https://doi.org/10.1207/s15516709cog1302_1);
+  [Bisra et al., 2018](https://doi.org/10.1007/s10648-018-9434-x)).
+- La retroalimentación sobre el proceso es la de mayor efecto ([Wisniewski,
+  Zierer y Hattie, 2020](https://doi.org/10.3389/fpsyg.2019.03087)): la rúbrica debe decir qué pieza falta.
 
 ## Evidencia del curso
 

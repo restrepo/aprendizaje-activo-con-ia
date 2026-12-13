@@ -15,11 +15,11 @@ reexplicar antes de discutir; por encima, basta una explicación breve.
 
 ## Evidencia de la literatura
 
-- Diez años de resultados en Harvard: Crouch y Mazur (2001); en universidades
-  de dos años: Lasry, Mazur y Watkins (2008).
+- Diez años de resultados en Harvard: [Crouch y Mazur (2001)](https://doi.org/10.1119/1.1374249); en universidades
+  de dos años: [Lasry, Mazur y Watkins (2008)](https://doi.org/10.1119/1.2978182).
 - La discusión entre pares mejora el desempeño incluso en una pregunta nueva
-  que nadie del par sabía responder (Smith et al., 2009).
-- Revisión de implementación: Vickrey et al. (2015).
+  que nadie del par sabía responder ([Smith et al., 2009](https://doi.org/10.1126/science.1165919)).
+- Revisión de implementación: [Vickrey et al. (2015)](https://doi.org/10.1187/cbe.14-11-0198).
 
 ## Evidencia del curso
 

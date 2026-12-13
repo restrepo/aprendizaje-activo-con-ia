@@ -17,10 +17,10 @@ altura de cada punto respecto a la referencia elegida.
 ## Evidencia de la literatura
 
 - Las representaciones múltiples (diagramas, tablas, ecuaciones) son centrales
-  en ISLE (Etkina y Van Heuvelen, 2007) y en la instrucción por modelación
-  (Hestenes, 1987; Brewe, 2008).
+  en ISLE ([Etkina y Van Heuvelen, 2007](https://doi.org/10.1119/RevPERv1.1.1)) y en la instrucción por modelación
+  ([Hestenes, 1987](https://doi.org/10.1119/1.15129); [Brewe, 2008](https://doi.org/10.1119/1.2983148)).
 - Pasar de la estructura del conocimiento al problema concreto es una
-  dificultad documentada en electromagnetismo (Bagno y Eylon, 1997).
+  dificultad documentada en electromagnetismo ([Bagno y Eylon, 1997](https://doi.org/10.1119/1.18642)).
 - Los ejemplos resueltos con desvanecimiento (G03) son el vehículo natural de
   esta rutina.
 

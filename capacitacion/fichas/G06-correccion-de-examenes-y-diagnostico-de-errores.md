@@ -17,14 +17,14 @@ tercera parte) si la corrección es correcta y la explicación es suya.
 ## Evidencia de la literatura
 
 - Sin una intervención explícita, incluso estudiantes avanzados de física no
-  aprenden de sus errores en los exámenes (Mason y Singh, 2010).
+  aprenden de sus errores en los exámenes ([Mason y Singh, 2010](https://doi.org/10.1119/1.3318805)).
 - Pedir que diagnostiquen sus errores con una guía ayuda a mejorar en
-  problemas posteriores (Yerushalmi et al., 2012).
+  problemas posteriores ([Yerushalmi et al., 2012](https://doi.org/10.1103/PhysRevSTPER.8.020109)).
 - Las correcciones de quices con explicación escrita mejoraron el aprendizaje
-  en cursos de física (Henderson y Harper, 2009).
-- La retroalimentación útil responde «qué sigue» (Hattie y Timperley, 2007),
+  en cursos de física ([Henderson y Harper, 2009](https://doi.org/10.1119/1.3264589)).
+- La retroalimentación útil responde «qué sigue» ([Hattie y Timperley, 2007](https://doi.org/10.3102/003465430298487)),
   y la información sobre la tarea y el proceso es la de mayor efecto
-  (Wisniewski, Zierer y Hattie, 2020).
+  ([Wisniewski, Zierer y Hattie, 2020](https://doi.org/10.3389/fpsyg.2019.03087)).
 
 ## Evidencia del curso
 

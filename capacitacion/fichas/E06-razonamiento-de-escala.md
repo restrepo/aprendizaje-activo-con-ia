@@ -21,8 +21,8 @@ Responder «¿qué pasa si…?» desde la expresión simbólica, sin recalcular 
 ## Evidencia de la literatura
 
 - Trabajar con expresiones simbólicas antes de sustituir y analizar casos
-  límite es parte de la modelación (Hestenes, 1987; Brewe, 2008) y de ISLE
-  (Etkina y Van Heuvelen, 2007).
+  límite es parte de la modelación ([Hestenes, 1987](https://doi.org/10.1119/1.15129); [Brewe, 2008](https://doi.org/10.1119/1.2983148)) y de ISLE
+  ([Etkina y Van Heuvelen, 2007](https://doi.org/10.1119/RevPERv1.1.1)).
 - La predicción antes de manipular un explorador (G05) es la forma de
   practicarlo en clase.
 

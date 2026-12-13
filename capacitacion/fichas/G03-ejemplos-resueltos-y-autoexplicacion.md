@@ -20,15 +20,15 @@ solo qué se hace.
 ## Evidencia de la literatura
 
 - Para principiantes, estudiar ejemplos resueltos es más eficiente que resolver
-  sin guía (Atkinson et al., 2000; Kirschner, Sweller y Clark, 2006).
+  sin guía ([Atkinson et al., 2000](https://doi.org/10.3102/00346543070002181); [Kirschner, Sweller y Clark, 2006](https://doi.org/10.1207/s15326985ep4102_1)).
 - Retirar los pasos de forma gradual ayuda a pasar del ejemplo al problema
-  (Renkl y Atkinson, 2003).
+  ([Renkl y Atkinson, 2003](https://doi.org/10.1207/S15326985EP3801_3)).
 - Con estudiantes que ya dominan el tema, el ejemplo completo deja de ayudar
-  (efecto de inversión por pericia, Kalyuga et al., 2003): el desvanecimiento
+  (efecto de inversión por pericia, [Kalyuga et al., 2003](https://doi.org/10.1207/S15326985EP3801_4)): el desvanecimiento
   debe avanzar.
-- Los estudiantes que se explican los ejemplos aprenden más de ellos (Chi et al.,
-  1989); inducir la autoexplicación tiene un efecto positivo en el metaanálisis
-  de Bisra et al. (2018).
+- Los estudiantes que se explican los ejemplos aprenden más de ellos ([Chi et al.,
+  1989](https://doi.org/10.1207/s15516709cog1302_1)); inducir la autoexplicación tiene un efecto positivo en el metaanálisis
+  de [Bisra et al. (2018)](https://doi.org/10.1007/s10648-018-9434-x).
 
 ## Evidencia del curso
 

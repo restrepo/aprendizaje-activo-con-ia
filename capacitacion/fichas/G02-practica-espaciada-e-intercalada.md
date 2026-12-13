@@ -15,14 +15,14 @@
 
 ## Evidencia de la literatura
 
-- La práctica distribuida produce más retención que la concentrada (Cepeda et
-  al., 2006) y es una de las dos técnicas de «alta utilidad» de Dunlosky et al.
-  (2013).
+- La práctica distribuida produce más retención que la concentrada ([Cepeda et
+  al., 2006](https://doi.org/10.1037/0033-2909.132.3.354)) y es una de las dos técnicas de «alta utilidad» de [Dunlosky et al.
+  (2013)](https://doi.org/10.1177/1529100612453266).
 - Mezclar problemas de matemáticas de distintos tipos mejoró el desempeño en
-  la prueba posterior frente a la práctica en bloque (Rohrer y Taylor, 2007).
+  la prueba posterior frente a la práctica en bloque ([Rohrer y Taylor, 2007](https://doi.org/10.1007/s11251-007-9015-8)).
 - Reaprender varias veces hasta un criterio mejoró el rendimiento en exámenes
-  de un curso y la retención a largo plazo (Rawson, Dunlosky y Sciartelli,
-  2013).
+  de un curso y la retención a largo plazo ([Rawson, Dunlosky y Sciartelli,
+  2013](https://doi.org/10.1007/s10648-013-9240-4)).
 
 ## Evidencia del curso
 

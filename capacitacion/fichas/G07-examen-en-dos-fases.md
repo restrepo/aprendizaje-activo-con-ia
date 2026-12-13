@@ -17,10 +17,10 @@ fase grupal no puede bajar la nota individual.
 ## Evidencia de la literatura
 
 - Diseño y experiencia en cursos de física de la Universidad de Columbia
-  Británica: Wieman, Rieger y Heiner (2014).
+  Británica: [Wieman, Rieger y Heiner (2014)](https://doi.org/10.1119/1.4849159).
 - En un estudio controlado en clase, la fase colaborativa mejoró el desempeño
-  posterior en las preguntas trabajadas en grupo (Gilley y Clarkston, 2014).
-- Jang et al. (2017) analizaron si el estudiante aprende en la fase
+  posterior en las preguntas trabajadas en grupo ([Gilley y Clarkston, 2014](https://doi.org/10.2505/4/jcst14_043_03_83)).
+- [Jang et al. (2017)](https://doi.org/10.1119/1.4974744) analizaron si el estudiante aprende en la fase
   colaborativa o solo copia, en cursos de física.
 
 ## Evidencia del curso

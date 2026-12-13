@@ -22,7 +22,7 @@ el curso:
 
 Propuesta basada en la evidencia general de práctica de recuperación y
 espaciada (G01, G02) y en el paso de verificación explícito de la resolución
-de problemas en grupo (Heller y Hollabaugh, 1992). No hay en la bibliografía de
+de problemas en grupo ([Heller y Hollabaugh, 1992](https://doi.org/10.1119/1.17118)). No hay en la bibliografía de
 este catálogo un estudio específico sobre esta rutina.
 
 ## Evidencia del curso

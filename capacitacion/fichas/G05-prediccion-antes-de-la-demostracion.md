@@ -14,9 +14,9 @@ predicción; luego se observa, se compara y se discute la diferencia.
 
 ## Evidencia de la literatura
 
-- Sokoloff y Thornton (1997) describen el procedimiento de ocho pasos;
-  Sharma et al. (2010) informan diez años de uso.
-- Thornton y Sokoloff (1998) midieron la ganancia con el inventario FMCE.
+- [Sokoloff y Thornton (1997)](https://doi.org/10.1119/1.2344715) describen el procedimiento de ocho pasos;
+  [Sharma et al. (2010)](https://doi.org/10.1103/PhysRevSTPER.6.020119) informan diez años de uso.
+- [Thornton y Sokoloff (1998)](https://doi.org/10.1119/1.18863) midieron la ganancia con el inventario FMCE.
 
 ## Evidencia del curso
 

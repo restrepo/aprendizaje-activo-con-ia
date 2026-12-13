@@ -14,7 +14,7 @@ Material previo para todas las sesiones: [fundamentos](fundamentos.md) y
 |---|---|---|
 | 0–10 | Tres preguntas de recuperación sobre la lectura previa, en un formulario | G01 |
 | 10–30 | Pregunta de pares: «¿qué técnica deja más recuerdo a una semana: releer el capítulo o hacer una prueba sin mirar?». Voto, discusión, segundo voto | G04 |
-| 30–60 | Lectura guiada de Deslauriers et al. (2019) y Freeman et al. (2014): qué midieron y qué no | — |
+| 30–60 | Lectura guiada de [Deslauriers et al. (2019)](https://doi.org/10.1073/pnas.1821936116) y [Freeman et al. (2014)](https://doi.org/10.1073/pnas.1319030111): qué midieron y qué no | — |
 | 60–90 | En grupos: con los datos de [evidencia del curso](evidencia-del-curso.md), clasificar los apartados por tipo de tarea y explicar dónde se pierden los puntos | E02 (justificar con principio, condición y conclusión) |
 | 90–115 | Puesta en común y elección de 2 fichas que cada profesor quisiera probar | — |
 | 115–120 | Papel de un minuto: lo más importante y lo más confuso | G09 |
@@ -51,7 +51,7 @@ convertirse en actividad con `nueva_actividad.py`.
 | Minutos | Actividad | Metodología que se modela |
 |---|---|---|
 | 0–40 | Examen en dos fases: el quiz de la sesión 3, primero solo (15 min) y luego en grupo (15 min) | G07 |
-| 40–70 | Calificador en modo profesor y modo estudiante con un examen de ejemplo; discusión de Kestin et al. (2025) y Bastani et al. (2025) | G08 |
+| 40–70 | Calificador en modo profesor y modo estudiante con un examen de ejemplo; discusión de [Kestin et al. (2025)](https://doi.org/10.1038/s41598-025-97652-6) y [Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122) | G08 |
 | 70–95 | Hoja de corrección: cada profesor diagnostica los errores de un examen anónimo de ejemplo con la lista de tipos de error | G06 |
 | 95–115 | Propuesta: cada profesor escribe, con la [plantilla](fichas/PLANTILLA.md), una ficha específica para su curso o la decisión de aprobar una ficha existente | — |
 | 115–120 | Cierre: qué se medirá y cuándo | — |

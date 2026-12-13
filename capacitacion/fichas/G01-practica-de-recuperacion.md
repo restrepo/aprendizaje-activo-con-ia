@@ -16,15 +16,15 @@ es baja o nula, para que el quiz sea práctica y no amenaza.
 ## Evidencia de la literatura
 
 - Hacer una prueba deja más recuerdo a una semana que volver a estudiar
-  (Roediger y Karpicke, 2006), y más que elaborar mapas conceptuales (Karpicke
-  y Blunt, 2011).
-- El metaanálisis de Adesope, Trevisan y Sundararajan (2017) encontró que las
+  ([Roediger y Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x)), y más que elaborar mapas conceptuales ([Karpicke
+  y Blunt, 2011](https://doi.org/10.1126/science.1199327)).
+- El metaanálisis de [Adesope, Trevisan y Sundararajan (2017)](https://doi.org/10.3102/0034654316689306) encontró que las
   pruebas de práctica superan a releer y a las demás condiciones de comparación.
-- La revisión de aula de Agarwal, Nunes y Blunt (2021) encontró beneficios
+- La revisión de aula de [Agarwal, Nunes y Blunt (2021)](https://doi.org/10.1007/s10648-021-09595-9) encontró beneficios
   consistentes en contextos escolares y universitarios reales.
-- Dunlosky et al. (2013) calificaron la práctica con pruebas como técnica de
+- [Dunlosky et al. (2013)](https://doi.org/10.1177/1529100612453266) calificaron la práctica con pruebas como técnica de
   «alta utilidad».
-- Guía para cursos universitarios de ciencias: Brame y Biel (2015).
+- Guía para cursos universitarios de ciencias: [Brame y Biel (2015)](https://doi.org/10.1187/cbe.14-11-0208).
 
 ## Evidencia del curso
 

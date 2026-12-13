@@ -17,11 +17,11 @@ problema gemelo que el estudiante resuelve sin ayuda**.
 
 - Un tutor de IA diseñado con los principios de la clase activa produjo más
   aprendizaje, en menos tiempo, que la clase activa misma, en un ensayo
-  controlado en un curso de física (Kestin et al., 2025).
+  controlado en un curso de física ([Kestin et al., 2025](https://doi.org/10.1038/s41598-025-97652-6)).
 - Con acceso libre a GPT-4, estudiantes de matemáticas mejoraron mientras lo
   usaban y rindieron un 17 % menos al quitarles el acceso que quienes nunca lo
-  tuvieron; un tutor con salvaguardas mitigó en buena parte ese daño (Bastani
-  et al., 2025).
+  tuvieron; un tutor con salvaguardas mitigó en buena parte ese daño ([Bastani
+  et al., 2025](https://doi.org/10.1073/pnas.2422633122)).
 
 ## Evidencia del curso
 
