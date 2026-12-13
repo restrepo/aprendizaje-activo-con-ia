@@ -47,105 +47,105 @@
       "titulo": "Cerrar el problema: número, unidad, redondeo e interpretación",
       "nivel": "especifica",
       "ficha": "fichas/E03-cerrar-el-problema.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: unidad en menú validado en 33 preguntas numéricas y cierre «Antes de seguir»",
+        "examenes": "restrepo/calificador-examenes@adce00c: indicación de cierre en la portada de plantilla/examen.tex y criterio de unidad de la respuesta final en el calificador"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "E04",
       "titulo": "De la fórmula general a la situación concreta",
       "nivel": "especifica",
       "ficha": "fichas/E04-de-la-formula-a-la-situacion.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: actividades ac-quien-empuja-grav (cap. 3) y ac-quien-empuja-coulomb (cap. 4), idea previa «La ley general basta…»",
+        "examenes": "restrepo/calificador-examenes@adce00c: indicación en la portada, tabla de interacciones en la solución de choque, problema inter-satelite en banco-rutinas y criterio en el calificador"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "E05",
       "titulo": "Gestión del tiempo y entrega completa del examen",
       "nivel": "especifica",
       "ficha": "fichas/E05-tiempo-y-entrega-completa.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "no aplica",
+        "examenes": "restrepo/calificador-examenes@adce00c: recuadro de estrategia y entrega (\\ifestrategia), propiedad minutos y armar --minutos, receta de simulacro corto, aviso de páginas sin foto en el calificador; las preguntas del formulario de Google las cambia el profesor"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "E06",
       "titulo": "Razonamiento de escala: «¿qué pasa si…?»",
       "nivel": "especifica",
       "ficha": "fichas/E06-razonamiento-de-escala.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: actividades ac-escala-energia (cap. 3) y ac-escala-coulomb (cap. 4)",
+        "examenes": "restrepo/calificador-examenes@adce00c: problema escala-coulomb en banco-rutinas y criterio de escala en el calificador"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "G01",
       "titulo": "Práctica de recuperación (quices cortos de bajo riesgo)",
       "nivel": "general",
       "ficha": "fichas/G01-practica-de-recuperacion.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: 28 actividades «Recuerda sin mirar» (ac-rec-*) al inicio de las secciones, auditoría en auditar_leccion.py",
+        "examenes": "restrepo/calificador-examenes@adce00c: receta de quiz semanal en banco-examenes con banco-rutinas"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "G02",
       "titulo": "Práctica espaciada e intercalada",
       "nivel": "general",
       "ficha": "fichas/G02-practica-espaciada-e-intercalada.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: actividades ac-intercalada-cap1 a cap4, auditoría en auditar_leccion.py",
+        "examenes": "restrepo/calificador-examenes@adce00c: línea \\ifacumulativo en la portada, receta de taller intercalado y campo acumulativo en examen.json"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "G03",
       "titulo": "Ejemplos resueltos con desvanecimiento y autoexplicación",
       "nivel": "general",
       "ficha": "fichas/G03-ejemplos-resueltos-y-autoexplicacion.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: tipo «ejemplo» en nueva_actividad.py, ej-rampa y su gemelo ac-gemelo-rampa",
+        "examenes": "restrepo/calificador-examenes@adce00c: entornos planteamiento y calculos con \\solucionparcialtrue (armar --solucion-parcial), solución por pasos de caida y problema pasos-rampa"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "G04",
@@ -197,45 +197,45 @@
       "titulo": "Examen en dos fases",
       "nivel": "general",
       "ficha": "fichas/G07-examen-en-dos-fases.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "no aplica",
+        "examenes": "restrepo/calificador-examenes@adce00c: colección fase2 y \\hojafasegrupal en la plantilla (armar --fase2), bloque fase2 en examen.json y nota final con la regla del máximo en el calificador"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "G08",
       "titulo": "Tutor de IA con salvaguardas",
       "nivel": "general",
       "ficha": "fichas/G08-tutor-de-ia-con-salvaguardas.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: reglas 1 a 4 en instructions.md",
+        "examenes": "restrepo/calificador-examenes@adce00c: reglas 1 a 4 en el chat de la página y en las instrucciones que copia el estudiante, campo gemelo en examen.json, comprobación en verificar.py"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     },
     {
       "id": "G09",
       "titulo": "Estructura del curso y transparencia",
       "nivel": "general",
       "ficha": "fichas/G09-estructura-y-transparencia.md",
-      "estado": "aprobada",
+      "estado": "implementada",
       "aprobada_por": "Diego Restrepo",
       "fecha_aprobacion": "2026-12-12",
       "alcance": "general",
       "implementacion": {
-        "lecciones": null,
-        "examenes": null
+        "lecciones": "restrepo/fundamentacion_en_fisica@6e3def7: dp-curso, ac-como-estudiar y dp-estudiar en el capítulo 0, guia-de-estudio.html",
+        "examenes": "restrepo/calificador-examenes@adce00c: criterios por tipo de apartado en la portada, campo tipo en examen.json y puntaje por tipo en el modo estudiante"
       },
-      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10."
+      "notas": "Aprobada el 2026-12-12 junto con las otras nueve fichas que seguían en propuesta: el profesor aprobó las 10. Implementada el 2026-12-13 (ramas fichas-10 de los dos repositorios). Evaluar con el próximo parcial y con la participación en las actividades nuevas (resumen_apartados.py, tipos de error)."
     }
   ]
 }
